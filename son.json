@@ -1,24 +1,24 @@
 {
- "n": 22600,
- "v": "14.5.0",
+ "n": 22700,
+ "v": "14.6.0",
  "apk": {
   "genel": {
-   "vc": 226,
-   "vn": "14.5.0",
-   "f": "genel-226.ozk",
-   "boy": 526815,
-   "sha": "60dbbd050ac6c044d6372ec6bd60b79b6eab49ff0f40a8d638aba38f0400aa11"
+   "vc": 227,
+   "vn": "14.6.0",
+   "f": "genel-227.ozk",
+   "boy": 539164,
+   "sha": "460d8afb9f2d35f913d5804b30cbba41e2994c14938f8efcfefdd99793500d79"
   },
   "teyp": {
-   "vc": 226,
-   "vn": "14.5.0",
-   "f": "teyp-226.ozk",
-   "boy": 18487663,
-   "sha": "532aebfa8a88d8cce284fc0e3bd42de2b89ae036f650446581c149816868b809"
+   "vc": 227,
+   "vn": "14.6.0",
+   "f": "teyp-227.ozk",
+   "boy": 18500012,
+   "sha": "d5d82696efe7c84ec8fbfc0e2f998b80262a71e94d1bc7a9caca8120581326af"
   }
  },
  "min": 99,
  "not": [
-  "Trafik ve harita"
+  "Şarkı bul"
  ]
 }

@@ -1,24 +1,24 @@
 {
- "n": 22700,
- "v": "14.6.0",
+ "n": 22801,
+ "v": "14.6.2",
  "apk": {
   "genel": {
-   "vc": 227,
-   "vn": "14.6.0",
-   "f": "genel-227.ozk",
+   "vc": 228,
+   "vn": "14.6.1",
+   "f": "genel-228.ozk",
    "boy": 539164,
-   "sha": "460d8afb9f2d35f913d5804b30cbba41e2994c14938f8efcfefdd99793500d79"
+   "sha": "e0921b40f4e7cd1fa7831473af89e0a24c8b5c64f023820e4a921d1498f78957"
   },
   "teyp": {
-   "vc": 227,
-   "vn": "14.6.0",
-   "f": "teyp-227.ozk",
+   "vc": 228,
+   "vn": "14.6.1",
+   "f": "teyp-228.ozk",
    "boy": 18500012,
-   "sha": "d5d82696efe7c84ec8fbfc0e2f998b80262a71e94d1bc7a9caca8120581326af"
+   "sha": "fcae114c9aec153f044fd700c57074f94aa02831a9a2635e6d73781969cccd05"
   }
  },
- "min": 99,
+ "min": 17,
  "not": [
-  "Şarkı bul"
+  "Ayarlar’da ekranların sürümü, güncellemeye kendiliğinden bakma"
  ]
 }

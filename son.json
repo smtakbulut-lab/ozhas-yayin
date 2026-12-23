@@ -1,6 +1,6 @@
 {
- "n": 22801,
- "v": "14.6.2",
+ "n": 22802,
+ "v": "14.6.3",
  "apk": {
   "genel": {
    "vc": 228,
@@ -19,6 +19,6 @@
  },
  "min": 17,
  "not": [
-  "Ayarlar’da ekranların sürümü, güncellemeye kendiliğinden bakma"
+  "Ekranlar ayrı ayrı, ad verilebiliyor"
  ]
 }

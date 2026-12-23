@@ -1,24 +1,24 @@
 {
- "n": 22500,
- "v": "14.4.0",
+ "n": 22600,
+ "v": "14.5.0",
  "apk": {
   "genel": {
-   "vc": 225,
-   "vn": "14.4.0",
-   "f": "genel-225.ozk",
-   "boy": 518561,
-   "sha": "c02321b8d9d1f4172c485c051dbb66cce1e3798f29d4e962e77c1bdbc435f1cc"
+   "vc": 226,
+   "vn": "14.5.0",
+   "f": "genel-226.ozk",
+   "boy": 526815,
+   "sha": "60dbbd050ac6c044d6372ec6bd60b79b6eab49ff0f40a8d638aba38f0400aa11"
   },
   "teyp": {
-   "vc": 225,
-   "vn": "14.4.0",
-   "f": "teyp-225.ozk",
-   "boy": 18479409,
-   "sha": "c94164d75a342fdbbebb2f6183a5f8db9220e530f0e3b4c525de1b0826ba26fd"
+   "vc": 226,
+   "vn": "14.5.0",
+   "f": "teyp-226.ozk",
+   "boy": 18487663,
+   "sha": "532aebfa8a88d8cce284fc0e3bd42de2b89ae036f650446581c149816868b809"
   }
  },
  "min": 99,
  "not": [
-  "Müzik ve güncelleme"
+  "Trafik ve harita"
  ]
 }

@@ -1,20 +1,24 @@
 {
- "n": 0,
- "v": "",
+ "n": 22500,
+ "v": "14.4.0",
  "apk": {
   "genel": {
-   "vc": 224,
-   "vn": "14.3.9",
-   "f": "genel-224.ozk",
-   "boy": 514465,
-   "sha": "1a40e6594af776b2b0f7def09788000660b90b516ee3b8f6a9ee3d664dcea602"
+   "vc": 225,
+   "vn": "14.4.0",
+   "f": "genel-225.ozk",
+   "boy": 518561,
+   "sha": "c02321b8d9d1f4172c485c051dbb66cce1e3798f29d4e962e77c1bdbc435f1cc"
   },
   "teyp": {
-   "vc": 224,
-   "vn": "14.3.9",
-   "f": "teyp-224.ozk",
-   "boy": 18475313,
-   "sha": "087020498b504655d80691be9ee23551a928d877c3df25bde8248edd70e91a6d"
+   "vc": 225,
+   "vn": "14.4.0",
+   "f": "teyp-225.ozk",
+   "boy": 18479409,
+   "sha": "c94164d75a342fdbbebb2f6183a5f8db9220e530f0e3b4c525de1b0826ba26fd"
   }
- }
+ },
+ "min": 99,
+ "not": [
+  "Müzik ve güncelleme"
+ ]
 }

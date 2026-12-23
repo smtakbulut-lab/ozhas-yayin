@@ -1,24 +1,24 @@
 {
- "n": 22900,
- "v": "14.7.0",
+ "n": 23000,
+ "v": "14.8.0",
  "apk": {
   "genel": {
-   "vc": 229,
-   "vn": "14.7.0",
-   "f": "genel-229.ozk",
-   "boy": 543260,
-   "sha": "540250f586838b3f1e9f62d115416cd02bc92d2b307db1d700e45af0ae6ce1bd"
+   "vc": 230,
+   "vn": "14.8.0",
+   "f": "genel-230.ozk",
+   "boy": 534948,
+   "sha": "50045240b0c67b27b388496458d79b33853b23be1c7a9e7bdce2b7cc21c83c5b"
   },
   "teyp": {
-   "vc": 229,
-   "vn": "14.7.0",
-   "f": "teyp-229.ozk",
-   "boy": 18504108,
-   "sha": "006932915f0cedc7f80c6f50a206e9c7d397ff530bfae3961007a0723d37b3b1"
+   "vc": 230,
+   "vn": "14.8.0",
+   "f": "teyp-230.ozk",
+   "boy": 18495796,
+   "sha": "733f91f57c20da94832d00cb42223925cbf7acd129dd28aa5d015bbae7ed0a72"
   }
  },
- "min": 18,
+ "min": 19,
  "not": [
-  "Paylaşım düzeltmesi, araç sayfası ayrı kartlar"
+  "Radyo ön belleği, hız sınırı, teypten arama, sağlık kaydı"
  ]
 }

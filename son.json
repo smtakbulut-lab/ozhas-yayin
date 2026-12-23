@@ -1,24 +1,24 @@
 {
- "n": 22802,
- "v": "14.6.3",
+ "n": 22900,
+ "v": "14.7.0",
  "apk": {
   "genel": {
-   "vc": 228,
-   "vn": "14.6.1",
-   "f": "genel-228.ozk",
-   "boy": 539164,
-   "sha": "e0921b40f4e7cd1fa7831473af89e0a24c8b5c64f023820e4a921d1498f78957"
+   "vc": 229,
+   "vn": "14.7.0",
+   "f": "genel-229.ozk",
+   "boy": 543260,
+   "sha": "540250f586838b3f1e9f62d115416cd02bc92d2b307db1d700e45af0ae6ce1bd"
   },
   "teyp": {
-   "vc": 228,
-   "vn": "14.6.1",
-   "f": "teyp-228.ozk",
-   "boy": 18500012,
-   "sha": "fcae114c9aec153f044fd700c57074f94aa02831a9a2635e6d73781969cccd05"
+   "vc": 229,
+   "vn": "14.7.0",
+   "f": "teyp-229.ozk",
+   "boy": 18504108,
+   "sha": "006932915f0cedc7f80c6f50a206e9c7d397ff530bfae3961007a0723d37b3b1"
   }
  },
- "min": 17,
+ "min": 18,
  "not": [
-  "Ekranlar ayrı ayrı, ad verilebiliyor"
+  "Paylaşım düzeltmesi, araç sayfası ayrı kartlar"
  ]
 }

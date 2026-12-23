@@ -1,0 +1,1 @@
+Özhas yayın dosyaları (şifreli).

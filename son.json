@@ -3,18 +3,18 @@
  "v": "",
  "apk": {
   "genel": {
-   "vc": 223,
-   "vn": "14.3.8",
-   "f": "genel-223.ozk",
+   "vc": 224,
+   "vn": "14.3.9",
+   "f": "genel-224.ozk",
    "boy": 514465,
-   "sha": "224aed4d96e9f5cf1a92be4857a7898229918ab5f099f1da008a1344baa92714"
+   "sha": "1a40e6594af776b2b0f7def09788000660b90b516ee3b8f6a9ee3d664dcea602"
   },
   "teyp": {
-   "vc": 223,
-   "vn": "14.3.8",
-   "f": "teyp-223.ozk",
+   "vc": 224,
+   "vn": "14.3.9",
+   "f": "teyp-224.ozk",
    "boy": 18475313,
-   "sha": "5fba7e0cef86037c087460854d38547d72741292a7df7c8b52a2c83e57f634da"
+   "sha": "087020498b504655d80691be9ee23551a928d877c3df25bde8248edd70e91a6d"
   }
  }
 }

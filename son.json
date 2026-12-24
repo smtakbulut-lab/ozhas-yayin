@@ -1,6 +1,6 @@
 {
- "n": 23500,
- "v": "14.13.0",
+ "n": 23501,
+ "v": "14.14.0",
  "apk": {
   "genel": {
    "vc": 230,
@@ -10,11 +10,11 @@
    "sha": "50045240b0c67b27b388496458d79b33853b23be1c7a9e7bdce2b7cc21c83c5b"
   },
   "teyp": {
-   "vc": 234,
-   "vn": "14.12.0",
-   "f": "teyp-234.ozk",
-   "boy": 18561512,
-   "sha": "11c01cb847813b41ff64c015f485a2270841a1b8402e892e5fadd6d78faf347b"
+   "vc": 236,
+   "vn": "14.14.0",
+   "f": "teyp-236.ozk",
+   "boy": 18623220,
+   "sha": "adc23cfbc2da683be55d2b0245251e716f7e2fe9be9fd367a02d5013c44a2d75"
   },
   "telefon": {
    "vc": 232,
@@ -40,7 +40,7 @@
  },
  "min": 19,
  "not": [
-  "Ekran internet gelmeden açılıyor, giriş arkada yapılıyor",
-  "Onvo ve Vankyo için özel sürüm: Ayarlar › Güncelleme"
+  "Teyp: OBD menüsü geldi: arıza, bütün beyinler, canlı değerler, muayene, bilgi",
+  "Teyp: Telefon düğmesi Android Auto’nun telefon sayfasını açıyor"
  ]
 }

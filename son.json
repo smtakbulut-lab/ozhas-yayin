@@ -1,6 +1,6 @@
 {
- "n": 23501,
- "v": "14.14.0",
+ "n": 23502,
+ "v": "14.14.1",
  "apk": {
   "genel": {
    "vc": 230,
@@ -40,7 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Teyp: OBD menüsü geldi: arıza, bütün beyinler, canlı değerler, muayene, bilgi",
-  "Teyp: Telefon düğmesi Android Auto’nun telefon sayfasını açıyor"
+  "Android Auto yazı ve harita boyu ayarı, ilk yarım ekran düzeltmesi"
  ]
 }

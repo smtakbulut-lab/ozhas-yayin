@@ -1,6 +1,6 @@
 {
- "n": 23200,
- "v": "14.10.0",
+ "n": 23300,
+ "v": "14.11.0",
  "apk": {
   "genel": {
    "vc": 230,
@@ -10,11 +10,11 @@
    "sha": "50045240b0c67b27b388496458d79b33853b23be1c7a9e7bdce2b7cc21c83c5b"
   },
   "teyp": {
-   "vc": 230,
-   "vn": "14.8.0",
-   "f": "teyp-230.ozk",
-   "boy": 18495796,
-   "sha": "733f91f57c20da94832d00cb42223925cbf7acd129dd28aa5d015bbae7ed0a72"
+   "vc": 233,
+   "vn": "14.11.0",
+   "f": "teyp-233.ozk",
+   "boy": 18549224,
+   "sha": "50bbe537ca842b0ae4a1b3392366241dbe81e88ff0fbd828ea3f7f48ed375b21"
   },
   "telefon": {
    "vc": 232,
@@ -26,6 +26,6 @@
  },
  "min": 19,
  "not": [
-  "Gelen mesaj arabada sesli okunur, teypten tek dokunuşla yanıtlanır (telefonda açılır)"
+  "Teyp: donma düzeltmesi, tek ekranda harita ve göstergeler, yazıları keskin yeni harita, bölge indirme, menüde Android Auto"
  ]
 }

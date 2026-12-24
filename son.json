@@ -1,6 +1,6 @@
 {
- "n": 23401,
- "v": "14.12.1",
+ "n": 23402,
+ "v": "14.12.2",
  "apk": {
   "genel": {
    "vc": 230,
@@ -26,7 +26,6 @@
  },
  "min": 19,
  "not": [
-  "Ana sayfa ikiye bölünebiliyor: üstte göstergeler, altta dokunulan Android Auto (Yarım düğmesi)",
-  "Rehber sayfası kalktı, telefon Android Auto'dan"
+  "Yarım ekran: göstergeler biraz küçüldü, Android Auto büyüdü; solda harita, sağda müzik (bir kez yeniden bağlanınca)"
  ]
 }

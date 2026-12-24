@@ -1,6 +1,6 @@
 {
- "n": 23502,
- "v": "14.14.1",
+ "n": 23503,
+ "v": "14.15.0",
  "apk": {
   "genel": {
    "vc": 230,
@@ -10,11 +10,11 @@
    "sha": "50045240b0c67b27b388496458d79b33853b23be1c7a9e7bdce2b7cc21c83c5b"
   },
   "teyp": {
-   "vc": 236,
-   "vn": "14.14.0",
-   "f": "teyp-236.ozk",
-   "boy": 18623220,
-   "sha": "adc23cfbc2da683be55d2b0245251e716f7e2fe9be9fd367a02d5013c44a2d75"
+   "vc": 237,
+   "vn": "14.15.0",
+   "f": "teyp-237.ozk",
+   "boy": 18652014,
+   "sha": "0e4f330e4bf2ae9987b58effde0d51cc16e2865852a8f4608090d063dcc37885"
   },
   "telefon": {
    "vc": 232,
@@ -24,22 +24,22 @@
    "sha": "07d64292461459fc37e4ccc06d9bec06ced3d6409ffa0e3f1c0cf6e83b2641b8"
   },
   "onvo": {
-   "vc": 235,
-   "vn": "14.13.0",
-   "f": "onvo-235.ozk",
-   "boy": 633574,
-   "sha": "f5381643bbe1d2743b004eb7b1d2576cff856c0c76457ae09527b0a0e075505b"
+   "vc": 237,
+   "vn": "14.15.0",
+   "f": "onvo-237.ozk",
+   "boy": 682968,
+   "sha": "e2a8bc6627ba48fb7a9826fe165c0b096b29f0e21968064924d55189ed923832"
   },
   "vankyo": {
-   "vc": 235,
-   "vn": "14.13.0",
-   "f": "vankyo-235.ozk",
-   "boy": 633574,
-   "sha": "a194a1e4b8d9813b305773b452377f9ed9f0f18814cbc668a7387bf456c9c236"
+   "vc": 237,
+   "vn": "14.15.0",
+   "f": "vankyo-237.ozk",
+   "boy": 682968,
+   "sha": "e42ac367e905e627b0e2c164f21699464b03428b815327d82b842caa4fe239fd"
   }
  },
  "min": 19,
  "not": [
-  "Android Auto yazı ve harita boyu ayarı, ilk yarım ekran düzeltmesi"
+  "Araç karnesi, araç kutusundan kilometre ve depo, vites önerisi, performans kipi, Özhas haritası düğmesi"
  ]
 }

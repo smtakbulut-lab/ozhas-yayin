@@ -1,6 +1,6 @@
 {
- "n": 23100,
- "v": "14.9.0",
+ "n": 23200,
+ "v": "14.10.0",
  "apk": {
   "genel": {
    "vc": 230,
@@ -17,15 +17,15 @@
    "sha": "733f91f57c20da94832d00cb42223925cbf7acd129dd28aa5d015bbae7ed0a72"
   },
   "telefon": {
-   "vc": 231,
-   "vn": "14.9.0",
-   "f": "telefon-231.ozk",
-   "boy": 543201,
-   "sha": "487513a97fa251d086822ce3acb369922858c44b727887e22b1b4f1d05c8b4fd"
+   "vc": 232,
+   "vn": "14.10.0",
+   "f": "telefon-232.ozk",
+   "boy": 555489,
+   "sha": "07d64292461459fc37e4ccc06d9bec06ced3d6409ffa0e3f1c0cf6e83b2641b8"
   }
  },
  "min": 19,
  "not": [
-  "Teypte telefonda çalan şarkının adı, kapağı ve ileri/geri (telefonda ayrı sürümle)"
+  "Gelen mesaj arabada sesli okunur, teypten tek dokunuşla yanıtlanır (telefonda açılır)"
  ]
 }

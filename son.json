@@ -1,6 +1,6 @@
 {
- "n": 23002,
- "v": "14.8.1",
+ "n": 23100,
+ "v": "14.9.0",
  "apk": {
   "genel": {
    "vc": 230,
@@ -15,10 +15,17 @@
    "f": "teyp-230.ozk",
    "boy": 18495796,
    "sha": "733f91f57c20da94832d00cb42223925cbf7acd129dd28aa5d015bbae7ed0a72"
+  },
+  "telefon": {
+   "vc": 231,
+   "vn": "14.9.0",
+   "f": "telefon-231.ozk",
+   "boy": 543201,
+   "sha": "487513a97fa251d086822ce3acb369922858c44b727887e22b1b4f1d05c8b4fd"
   }
  },
  "min": 19,
  "not": [
-  "Harita internet gelince kendiliğinden dolar, ok yolun üstünde"
+  "Teypte telefonda çalan şarkının adı, kapağı ve ileri/geri (telefonda ayrı sürümle)"
  ]
 }

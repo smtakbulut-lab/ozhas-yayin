@@ -1,6 +1,6 @@
 {
- "n": 23302,
- "v": "14.11.2",
+ "n": 23400,
+ "v": "14.12.0",
  "apk": {
   "genel": {
    "vc": 230,
@@ -10,11 +10,11 @@
    "sha": "50045240b0c67b27b388496458d79b33853b23be1c7a9e7bdce2b7cc21c83c5b"
   },
   "teyp": {
-   "vc": 233,
-   "vn": "14.11.0",
-   "f": "teyp-233.ozk",
-   "boy": 18549224,
-   "sha": "50bbe537ca842b0ae4a1b3392366241dbe81e88ff0fbd828ea3f7f48ed375b21"
+   "vc": 234,
+   "vn": "14.12.0",
+   "f": "teyp-234.ozk",
+   "boy": 18561512,
+   "sha": "11c01cb847813b41ff64c015f485a2270841a1b8402e892e5fadd6d78faf347b"
   },
   "telefon": {
    "vc": 232,
@@ -26,6 +26,6 @@
  },
  "min": 19,
  "not": [
-  "Teyp: donma düzeltmesi, tek ekranda harita ve göstergeler, yazıları keskin yeni harita, bölge indirme, menüde Android Auto"
+  "Android Auto artık Özhas'ın ekranında: ana sayfada küçük, dokununca büyük"
  ]
 }

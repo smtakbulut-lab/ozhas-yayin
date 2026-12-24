@@ -1,6 +1,6 @@
 {
- "n": 23000,
- "v": "14.8.0",
+ "n": 23001,
+ "v": "14.8.1",
  "apk": {
   "genel": {
    "vc": 230,
@@ -19,6 +19,6 @@
  },
  "min": 19,
  "not": [
-  "Radyo ön belleği, hız sınırı, teypten arama, sağlık kaydı"
+  "Harita internet gelince kendiliğinden dolar, ok yolun üstünde"
  ]
 }

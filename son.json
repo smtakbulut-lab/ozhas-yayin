@@ -1,6 +1,6 @@
 {
- "n": 23400,
- "v": "14.12.0",
+ "n": 23401,
+ "v": "14.12.1",
  "apk": {
   "genel": {
    "vc": 230,
@@ -26,6 +26,7 @@
  },
  "min": 19,
  "not": [
-  "Android Auto artık Özhas'ın ekranında: ana sayfada küçük, dokununca büyük"
+  "Ana sayfa ikiye bölünebiliyor: üstte göstergeler, altta dokunulan Android Auto (Yarım düğmesi)",
+  "Rehber sayfası kalktı, telefon Android Auto'dan"
  ]
 }

@@ -1,6 +1,6 @@
 {
- "n": 23402,
- "v": "14.12.2",
+ "n": 23500,
+ "v": "14.13.0",
  "apk": {
   "genel": {
    "vc": 230,
@@ -22,10 +22,25 @@
    "f": "telefon-232.ozk",
    "boy": 555489,
    "sha": "07d64292461459fc37e4ccc06d9bec06ced3d6409ffa0e3f1c0cf6e83b2641b8"
+  },
+  "onvo": {
+   "vc": 235,
+   "vn": "14.13.0",
+   "f": "onvo-235.ozk",
+   "boy": 633574,
+   "sha": "f5381643bbe1d2743b004eb7b1d2576cff856c0c76457ae09527b0a0e075505b"
+  },
+  "vankyo": {
+   "vc": 235,
+   "vn": "14.13.0",
+   "f": "vankyo-235.ozk",
+   "boy": 633574,
+   "sha": "a194a1e4b8d9813b305773b452377f9ed9f0f18814cbc668a7387bf456c9c236"
   }
  },
  "min": 19,
  "not": [
-  "Yarım ekran: göstergeler biraz küçüldü, Android Auto büyüdü; solda harita, sağda müzik (bir kez yeniden bağlanınca)"
+  "Ekran internet gelmeden açılıyor, giriş arkada yapılıyor",
+  "Onvo ve Vankyo için özel sürüm: Ayarlar › Güncelleme"
  ]
 }

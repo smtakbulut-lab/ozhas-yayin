@@ -1,6 +1,6 @@
 {
- "n": 23504,
- "v": "14.15.1",
+ "n": 23505,
+ "v": "14.15.2",
  "apk": {
   "genel": {
    "vc": 230,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "A. Auto'ya basınca ekran seçenekleri: Tam, Yarım, Küçük, Özhas haritası"
+  "Egzoz satırları kaldırıldı, depo 0 yazma hatası düzeltildi"
  ]
 }

@@ -1,6 +1,6 @@
 {
- "n": 23801,
- "v": "14.16.0",
+ "n": 23901,
+ "v": "14.17.0",
  "apk": {
   "genel": {
    "vc": 230,
@@ -10,11 +10,11 @@
    "sha": "50045240b0c67b27b388496458d79b33853b23be1c7a9e7bdce2b7cc21c83c5b"
   },
   "teyp": {
-   "vc": 238,
-   "vn": "14.16.0",
-   "f": "teyp-238.ozk",
-   "boy": 18656110,
-   "sha": "8b3b4cf24745e0a4e68452763fc5dedc4435c8e7429caf1e88d8d881102ef4f8"
+   "vc": 239,
+   "vn": "14.17.0",
+   "f": "teyp-239.ozk",
+   "boy": 18664426,
+   "sha": "2d18b960b77d31c95fdead1885fc66e6289f3a1a5d589bcfcbcfc99eb5cafb1b"
   },
   "telefon": {
    "vc": 232,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Oksijen sensörü ve egzoz sıcaklığı karnede"
+  "İyileştirme planı ve Claude bağlantısı"
  ]
 }

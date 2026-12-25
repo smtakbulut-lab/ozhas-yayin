@@ -1,6 +1,6 @@
 {
- "n": 24204,
- "v": "14.24.0",
+ "n": 24205,
+ "v": "14.24.1",
  "apk": {
   "genel": {
    "vc": 242,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Bütün teyp sayfaları yeni görünümde"
+  "Duraklatıp devam edince donma düzeldi"
  ]
 }

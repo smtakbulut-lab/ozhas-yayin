@@ -1,6 +1,6 @@
 {
- "n": 23505,
- "v": "14.15.2",
+ "n": 23801,
+ "v": "14.16.0",
  "apk": {
   "genel": {
    "vc": 230,
@@ -10,11 +10,11 @@
    "sha": "50045240b0c67b27b388496458d79b33853b23be1c7a9e7bdce2b7cc21c83c5b"
   },
   "teyp": {
-   "vc": 237,
-   "vn": "14.15.0",
-   "f": "teyp-237.ozk",
-   "boy": 18652014,
-   "sha": "0e4f330e4bf2ae9987b58effde0d51cc16e2865852a8f4608090d063dcc37885"
+   "vc": 238,
+   "vn": "14.16.0",
+   "f": "teyp-238.ozk",
+   "boy": 18656110,
+   "sha": "8b3b4cf24745e0a4e68452763fc5dedc4435c8e7429caf1e88d8d881102ef4f8"
   },
   "telefon": {
    "vc": 232,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Egzoz satırları kaldırıldı, depo 0 yazma hatası düzeltildi"
+  "Oksijen sensörü ve egzoz sıcaklığı karnede"
  ]
 }

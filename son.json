@@ -1,6 +1,6 @@
 {
- "n": 23901,
- "v": "14.17.0",
+ "n": 23902,
+ "v": "14.18.0",
  "apk": {
   "genel": {
    "vc": 230,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "İyileştirme planı ve Claude bağlantısı"
+  "Benzin fiyatı ve en avantajlı istasyon, benzin al uyarısı, bilgi bandı, 60–100 ölçümü"
  ]
 }

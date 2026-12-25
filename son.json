@@ -1,6 +1,6 @@
 {
- "n": 24001,
- "v": "14.19.0",
+ "n": 24101,
+ "v": "14.20.0",
  "apk": {
   "genel": {
    "vc": 230,
@@ -10,11 +10,11 @@
    "sha": "50045240b0c67b27b388496458d79b33853b23be1c7a9e7bdce2b7cc21c83c5b"
   },
   "teyp": {
-   "vc": 240,
-   "vn": "14.19.0",
-   "f": "teyp-240.ozk",
+   "vc": 241,
+   "vn": "14.20.0",
+   "f": "teyp-241.ozk",
    "boy": 18676775,
-   "sha": "b24b6fd401029a1a05d829846d82ec4800da8d4e93c9fb06622ec33d8ff93b24"
+   "sha": "775316570cd2432116b09302f067f3834767ae62948e34302d53d1419a3afab6"
   },
   "telefon": {
    "vc": 232,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Ses tek yoldan: en son açılan çalar, Android Auto kopunca ses kaybolmaz"
+  "Ses tek yoldan; çalan şarkının adı teybin kendi Bluetooth'undan"
  ]
 }

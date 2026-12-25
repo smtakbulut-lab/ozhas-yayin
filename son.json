@@ -1,6 +1,6 @@
 {
- "n": 23503,
- "v": "14.15.0",
+ "n": 23504,
+ "v": "14.15.1",
  "apk": {
   "genel": {
    "vc": 230,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Araç karnesi, araç kutusundan kilometre ve depo, vites önerisi, performans kipi, Özhas haritası düğmesi"
+  "A. Auto'ya basınca ekran seçenekleri: Tam, Yarım, Küçük, Özhas haritası"
  ]
 }

@@ -1,0 +1,25 @@
+{
+ "dizi": "Özhas Fragmanları",
+ "L": [
+  {
+   "b": 1,
+   "ad": "Gece Yolu",
+   "alt": "Teybin sayfaları, gece yolunda",
+   "sn": 57,
+   "v": "1.mp4",
+   "k": "1.jpg",
+   "boy": 15026533,
+   "sha": "1368876f222f60dfc770d6c6ad1a6fa229936ed0ee399ac1faf164548acbd211"
+  },
+  {
+   "b": 2,
+   "ad": "Plak",
+   "alt": "Her şarkı başka bir yol",
+   "sn": 73,
+   "v": "2.mp4",
+   "k": "2.jpg",
+   "boy": 32361143,
+   "sha": "02cb9bd9186917ed364955c982a7a3db7baf209d83d76f9c948b633441ebe6bb"
+  }
+ ]
+}

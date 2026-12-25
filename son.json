@@ -1,20 +1,20 @@
 {
- "n": 24102,
- "v": "14.20.1",
+ "n": 24201,
+ "v": "14.21.0",
  "apk": {
   "genel": {
-   "vc": 230,
-   "vn": "14.8.0",
-   "f": "genel-230.ozk",
-   "boy": 534948,
-   "sha": "50045240b0c67b27b388496458d79b33853b23be1c7a9e7bdce2b7cc21c83c5b"
+   "vc": 242,
+   "vn": "14.21.0",
+   "f": "genel-242.ozk",
+   "boy": 711825,
+   "sha": "23b82dd5c9965f47578c6ef58c4146f613734d747b090b3321a01246382246ca"
   },
   "teyp": {
-   "vc": 241,
-   "vn": "14.20.0",
-   "f": "teyp-241.ozk",
-   "boy": 18676775,
-   "sha": "775316570cd2432116b09302f067f3834767ae62948e34302d53d1419a3afab6"
+   "vc": 242,
+   "vn": "14.21.0",
+   "f": "teyp-242.ozk",
+   "boy": 18680871,
+   "sha": "4fe59a88dc68cc3f69281051bfbd503d56797fa621a77a37d9f17f21597a9bfa"
   },
   "telefon": {
    "vc": 232,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Telefonda kurulum sorusu kalktı; şarkı adını teyp verir"
+  "Paylaşım kapanmaz, analiz grafikleri, Android Auto sayfası"
  ]
 }

@@ -1,6 +1,6 @@
 {
- "n": 24301,
- "v": "14.25.0",
+ "n": 24302,
+ "v": "14.26.0",
  "apk": {
   "genel": {
    "vc": 243,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Film ön belleği: kısa kopmada durmadan oynar"
+  "TV yeni görünüm (Ufuk) ve Özhas fragmanları"
  ]
 }

@@ -1,6 +1,6 @@
 {
- "n": 24101,
- "v": "14.20.0",
+ "n": 24102,
+ "v": "14.20.1",
  "apk": {
   "genel": {
    "vc": 230,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Ses tek yoldan; çalan şarkının adı teybin kendi Bluetooth'undan"
+  "Telefonda kurulum sorusu kalktı; şarkı adını teyp verir"
  ]
 }

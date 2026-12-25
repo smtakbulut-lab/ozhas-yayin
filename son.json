@@ -1,6 +1,6 @@
 {
- "n": 24202,
- "v": "14.22.0",
+ "n": 24203,
+ "v": "14.23.0",
  "apk": {
   "genel": {
    "vc": 242,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Canlı görünüm: ufuk, karşılama, ışıklı kadran, müziğin renkleri"
+  "Yeni ana ekran: Ufuk. Eski görünüm tek dokunuş uzakta"
  ]
 }

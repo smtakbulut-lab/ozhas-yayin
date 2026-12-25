@@ -1,20 +1,20 @@
 {
- "n": 24205,
- "v": "14.24.1",
+ "n": 24301,
+ "v": "14.25.0",
  "apk": {
   "genel": {
-   "vc": 242,
-   "vn": "14.21.0",
-   "f": "genel-242.ozk",
-   "boy": 711825,
-   "sha": "23b82dd5c9965f47578c6ef58c4146f613734d747b090b3321a01246382246ca"
+   "vc": 243,
+   "vn": "14.25.0",
+   "f": "genel-243.ozk",
+   "boy": 736522,
+   "sha": "5911e20ea2331f0834b1950f6f31b8f110017dd8514931d2581df048479c87a8"
   },
   "teyp": {
-   "vc": 242,
-   "vn": "14.21.0",
-   "f": "teyp-242.ozk",
-   "boy": 18680871,
-   "sha": "4fe59a88dc68cc3f69281051bfbd503d56797fa621a77a37d9f17f21597a9bfa"
+   "vc": 243,
+   "vn": "14.25.0",
+   "f": "teyp-243.ozk",
+   "boy": 18701472,
+   "sha": "d1b5ce62a5c28f1f3688f4b967c8d241d59017511a9f5ab57962e32a4ffb456c"
   },
   "telefon": {
    "vc": 232,
@@ -24,22 +24,22 @@
    "sha": "07d64292461459fc37e4ccc06d9bec06ced3d6409ffa0e3f1c0cf6e83b2641b8"
   },
   "onvo": {
-   "vc": 237,
-   "vn": "14.15.0",
-   "f": "onvo-237.ozk",
-   "boy": 682968,
-   "sha": "e2a8bc6627ba48fb7a9826fe165c0b096b29f0e21968064924d55189ed923832"
+   "vc": 243,
+   "vn": "14.25.0",
+   "f": "onvo-243.ozk",
+   "boy": 736522,
+   "sha": "91426bd314e6018c44981b375e5b1abf8e77b999937d7b10eecbdfaa94251985"
   },
   "vankyo": {
-   "vc": 237,
-   "vn": "14.15.0",
-   "f": "vankyo-237.ozk",
-   "boy": 682968,
-   "sha": "e42ac367e905e627b0e2c164f21699464b03428b815327d82b842caa4fe239fd"
+   "vc": 243,
+   "vn": "14.25.0",
+   "f": "vankyo-243.ozk",
+   "boy": 736522,
+   "sha": "90ac3eb7c5c26af9593e83a5c95843c7d36876997846079bb4936f5ca47835e7"
   }
  },
  "min": 19,
  "not": [
-  "Duraklatıp devam edince donma düzeldi"
+  "Film ön belleği: kısa kopmada durmadan oynar"
  ]
 }

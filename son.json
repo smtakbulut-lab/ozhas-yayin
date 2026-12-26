@@ -1,6 +1,6 @@
 {
- "n": 24306,
- "v": "14.27.0",
+ "n": 24307,
+ "v": "14.27.1",
  "apk": {
   "genel": {
    "vc": 243,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Teyp: Android Auto açıkken ayrı ana sayfa, telefon sesi Bluetooth'a kendiliğinden döner"
+  "Teyp: bildirimden sonra ses kendiliğinden döner, Android Auto düğmesi sormaz"
  ]
 }

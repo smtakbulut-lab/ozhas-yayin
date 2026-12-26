@@ -1,6 +1,6 @@
 {
- "n": 24303,
- "v": "14.26.1",
+ "n": 24304,
+ "v": "14.26.2",
  "apk": {
   "genel": {
    "vc": 243,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Teyp güncellemesi: bozuk inen dosya kendiliğinden yeniden alınır"
+  "Teyp: hazır güncelleme kendiliğinden açılır, NOx kaydı için kırmızı uyarı çıkmaz"
  ]
 }

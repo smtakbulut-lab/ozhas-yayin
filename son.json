@@ -1,6 +1,6 @@
 {
- "n": 24701,
- "v": "14.31.0",
+ "n": 24702,
+ "v": "14.32.0",
  "apk": {
   "genel": {
    "vc": 247,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Müzik telefondan çalarken yol tarifini telefon okur"
+  "Sekiz resimli gökyüzü teması, menü sırası yeni menüye göre"
  ]
 }

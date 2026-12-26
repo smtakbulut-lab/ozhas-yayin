@@ -1,20 +1,20 @@
 {
- "n": 24503,
- "v": "14.29.0",
+ "n": 24601,
+ "v": "14.30.0",
  "apk": {
   "genel": {
-   "vc": 245,
-   "vn": "14.28.1",
-   "f": "genel-245.ozk",
-   "boy": 789770,
-   "sha": "07a7745894a772d1d0058f26692a37c954f2b5b961d92c1d7d3a504e65dc7e72"
+   "vc": 246,
+   "vn": "14.30.0",
+   "f": "genel-246.ozk",
+   "boy": 802120,
+   "sha": "e56a7af4be539f83178a959f050fc8f0d7a3dbad820ff9bf45b5b890bdace727"
   },
   "teyp": {
-   "vc": 245,
-   "vn": "14.28.1",
-   "f": "teyp-245.ozk",
-   "boy": 18758816,
-   "sha": "ed0e55b83926e1ceab07e5f9500f986000ceebfb9254cce35ad11655b1005cf1"
+   "vc": 246,
+   "vn": "14.30.0",
+   "f": "teyp-246.ozk",
+   "boy": 18771166,
+   "sha": "1bbdf43aa1df85a8c6cf7e280a129c84182c056a9f52dec7282e2a7be390b4a2"
   },
   "telefon": {
    "vc": 232,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Teyp: göstergenin ortasında saydam harita"
+  "Konuşan uyarılar, karşılama, Annemler, ev ve iş öğrenme"
  ]
 }

@@ -1,20 +1,20 @@
 {
- "n": 24602,
- "v": "14.30.1",
+ "n": 24701,
+ "v": "14.31.0",
  "apk": {
   "genel": {
-   "vc": 246,
-   "vn": "14.30.0",
-   "f": "genel-246.ozk",
-   "boy": 802120,
-   "sha": "e56a7af4be539f83178a959f050fc8f0d7a3dbad820ff9bf45b5b890bdace727"
+   "vc": 247,
+   "vn": "14.31.0",
+   "f": "genel-247.ozk",
+   "boy": 810312,
+   "sha": "ca586a223ae2a1ef49a6df0a58af803d5b2c2be5ae5f48ea4d065a28be772129"
   },
   "teyp": {
-   "vc": 246,
-   "vn": "14.30.0",
-   "f": "teyp-246.ozk",
-   "boy": 18771166,
-   "sha": "1bbdf43aa1df85a8c6cf7e280a129c84182c056a9f52dec7282e2a7be390b4a2"
+   "vc": 247,
+   "vn": "14.31.0",
+   "f": "teyp-247.ozk",
+   "boy": 18779358,
+   "sha": "049aa95f21eca8f31608f789822aa4401f889769af71b4e4e8dcf1b7d2a394f9"
   },
   "telefon": {
    "vc": 232,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Yol tarifi sesi duyulur, dönüş yazısı büyüdü, müzik takılması için araç sorgusu seyreldi"
+  "Müzik telefondan çalarken yol tarifini telefon okur"
  ]
 }

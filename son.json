@@ -1,20 +1,20 @@
 {
- "n": 24309,
- "v": "14.27.3",
+ "n": 24401,
+ "v": "14.28.0",
  "apk": {
   "genel": {
-   "vc": 243,
-   "vn": "14.25.0",
-   "f": "genel-243.ozk",
-   "boy": 736522,
-   "sha": "5911e20ea2331f0834b1950f6f31b8f110017dd8514931d2581df048479c87a8"
+   "vc": 244,
+   "vn": "14.28.0",
+   "f": "genel-244.ozk",
+   "boy": 789770,
+   "sha": "5a0a7262eef20040f754162d6c31a6c2203e857e1c8fb128465f5a851693b7d2"
   },
   "teyp": {
-   "vc": 243,
-   "vn": "14.25.0",
-   "f": "teyp-243.ozk",
-   "boy": 18701472,
-   "sha": "d1b5ce62a5c28f1f3688f4b967c8d241d59017511a9f5ab57962e32a4ffb456c"
+   "vc": 244,
+   "vn": "14.28.0",
+   "f": "teyp-244.ozk",
+   "boy": 18754720,
+   "sha": "94264828208468e024579d3bd6d1377ee23f175cb434f6698b06fe51d5ca8cd1"
   },
   "telefon": {
    "vc": 232,
@@ -24,22 +24,22 @@
    "sha": "07d64292461459fc37e4ccc06d9bec06ced3d6409ffa0e3f1c0cf6e83b2641b8"
   },
   "onvo": {
-   "vc": 243,
-   "vn": "14.25.0",
-   "f": "onvo-243.ozk",
-   "boy": 736522,
-   "sha": "91426bd314e6018c44981b375e5b1abf8e77b999937d7b10eecbdfaa94251985"
+   "vc": 244,
+   "vn": "14.28.0",
+   "f": "onvo-244.ozk",
+   "boy": 789770,
+   "sha": "3af93e9d41aa484baf5f049c856b7c6568196de48a2762a48b1534f21a204262"
   },
   "vankyo": {
-   "vc": 243,
-   "vn": "14.25.0",
-   "f": "vankyo-243.ozk",
-   "boy": 736522,
-   "sha": "90ac3eb7c5c26af9593e83a5c95843c7d36876997846079bb4936f5ca47835e7"
+   "vc": 244,
+   "vn": "14.28.0",
+   "f": "vankyo-244.ozk",
+   "boy": 789770,
+   "sha": "1acdd4d771c1d27688df72f77aad78747bf1a9cf9d41fdbafb896c2615db8917"
   }
  },
  "min": 19,
  "not": [
-  "TV: film oynarken ön bellekte kaç saniye hazır olduğu yazar"
+  "Canlı yayında ön bellek (yeni uygulama ile), trafik daha erken gelir, TV sayfası yeni görünümde kalır"
  ]
 }

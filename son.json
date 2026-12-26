@@ -1,6 +1,6 @@
 {
- "n": 24902,
- "v": "14.35.1",
+ "n": 24903,
+ "v": "14.35.2",
  "apk": {
   "genel": {
    "vc": 249,
@@ -40,7 +40,7 @@
  },
  "min": 19,
  "not": [
-  "Samsung: Özhas fragmanları açılıyor",
-  "Ana menüdeki kutular: beIN Sports 1, son izlenenler, yeniler"
+  "Bekçi: açılmayan ya da donan yayını Özhas kendisi düzeltir",
+  "Samsung: fragmandan sonra yayınlar açılmıyordu, düzeldi"
  ]
 }

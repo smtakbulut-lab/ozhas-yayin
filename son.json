@@ -1,20 +1,20 @@
 {
- "n": 24702,
- "v": "14.32.0",
+ "n": 24801,
+ "v": "14.33.0",
  "apk": {
   "genel": {
-   "vc": 247,
-   "vn": "14.31.0",
-   "f": "genel-247.ozk",
-   "boy": 810312,
-   "sha": "ca586a223ae2a1ef49a6df0a58af803d5b2c2be5ae5f48ea4d065a28be772129"
+   "vc": 248,
+   "vn": "14.33.0",
+   "f": "genel-248.ozk",
+   "boy": 822659,
+   "sha": "19c598e2b5954bb14bf1e8f7b2165ee6b93853d68424e521c515952180282eb4"
   },
   "teyp": {
-   "vc": 247,
-   "vn": "14.31.0",
-   "f": "teyp-247.ozk",
-   "boy": 18779358,
-   "sha": "049aa95f21eca8f31608f789822aa4401f889769af71b4e4e8dcf1b7d2a394f9"
+   "vc": 248,
+   "vn": "14.33.0",
+   "f": "teyp-248.ozk",
+   "boy": 18791705,
+   "sha": "3147172ca572affd0165a33b9c445cf95593c11f26438f3bb3333104be81b064"
   },
   "telefon": {
    "vc": 232,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Sekiz resimli gökyüzü teması, menü sırası yeni menüye göre"
+  "Android Auto bağlıyken bütün ses ondan, kendiliğinden değişen arka plan, kapaklar bellekte"
  ]
 }

@@ -1,6 +1,6 @@
 {
- "n": 24801,
- "v": "14.33.0",
+ "n": 24802,
+ "v": "14.34.0",
  "apk": {
   "genel": {
    "vc": 248,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Android Auto bağlıyken bütün ses ondan, kendiliğinden değişen arka plan, kapaklar bellekte"
+  "Arka plan: bir manzara, bir hava ve gökyüzü resmi; yumuşak geçiş; ay gerçek evresinde"
  ]
 }

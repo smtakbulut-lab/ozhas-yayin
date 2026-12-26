@@ -1,6 +1,6 @@
 {
- "n": 24601,
- "v": "14.30.0",
+ "n": 24602,
+ "v": "14.30.1",
  "apk": {
   "genel": {
    "vc": 246,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Konuşan uyarılar, karşılama, Annemler, ev ve iş öğrenme"
+  "Yol tarifi sesi duyulur, dönüş yazısı büyüdü, müzik takılması için araç sorgusu seyreldi"
  ]
 }

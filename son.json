@@ -1,6 +1,6 @@
 {
- "n": 24308,
- "v": "14.27.2",
+ "n": 24309,
+ "v": "14.27.3",
  "apk": {
   "genel": {
    "vc": 243,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Teyp: Android Auto ana sayfada pencere, A. Auto sayfasında tam ekran"
+  "TV: film oynarken ön bellekte kaç saniye hazır olduğu yazar"
  ]
 }

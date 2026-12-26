@@ -1,6 +1,6 @@
 {
- "n": 24304,
- "v": "14.26.2",
+ "n": 24305,
+ "v": "14.26.3",
  "apk": {
   "genel": {
    "vc": 243,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Teyp: hazır güncelleme kendiliğinden açılır, NOx kaydı için kırmızı uyarı çıkmaz"
+  "Teyp: Android Auto hafifletildi, sesi kendiliğinden geri gelir"
  ]
 }

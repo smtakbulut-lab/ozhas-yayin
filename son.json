@@ -1,6 +1,6 @@
 {
- "n": 24502,
- "v": "14.28.2",
+ "n": 24503,
+ "v": "14.29.0",
  "apk": {
   "genel": {
    "vc": 245,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Teyp: gösterge ekranı yenilendi, yol dönüşe göre kıvrılır"
+  "Teyp: göstergenin ortasında saydam harita"
  ]
 }

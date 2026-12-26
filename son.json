@@ -1,20 +1,20 @@
 {
- "n": 24802,
- "v": "14.34.0",
+ "n": 24901,
+ "v": "14.35.0",
  "apk": {
   "genel": {
-   "vc": 248,
-   "vn": "14.33.0",
-   "f": "genel-248.ozk",
-   "boy": 822659,
-   "sha": "19c598e2b5954bb14bf1e8f7b2165ee6b93853d68424e521c515952180282eb4"
+   "vc": 249,
+   "vn": "14.35.0",
+   "f": "genel-249.ozk",
+   "boy": 872001,
+   "sha": "cffbdeead8ff4cc9aa32ecbecd3cc1bd0f34d3b9e97ba68ccf2676fa7c63899f"
   },
   "teyp": {
-   "vc": 248,
-   "vn": "14.33.0",
-   "f": "teyp-248.ozk",
-   "boy": 18791705,
-   "sha": "3147172ca572affd0165a33b9c445cf95593c11f26438f3bb3333104be81b064"
+   "vc": 249,
+   "vn": "14.35.0",
+   "f": "teyp-249.ozk",
+   "boy": 18836951,
+   "sha": "1347cc74b1d524382b8872d7ba8349a2cff904e7a8156ba6d3d34652a4afe5e7"
   },
   "telefon": {
    "vc": 232,
@@ -24,22 +24,22 @@
    "sha": "07d64292461459fc37e4ccc06d9bec06ced3d6409ffa0e3f1c0cf6e83b2641b8"
   },
   "onvo": {
-   "vc": 244,
-   "vn": "14.28.0",
-   "f": "onvo-244.ozk",
-   "boy": 789770,
-   "sha": "3af93e9d41aa484baf5f049c856b7c6568196de48a2762a48b1534f21a204262"
+   "vc": 249,
+   "vn": "14.35.0",
+   "f": "onvo-249.ozk",
+   "boy": 867905,
+   "sha": "80181771920766e7d36a1c7c8f9a245905813b3d51883807f1a4297abf4ad9ae"
   },
   "vankyo": {
-   "vc": 244,
-   "vn": "14.28.0",
-   "f": "vankyo-244.ozk",
-   "boy": 789770,
-   "sha": "1acdd4d771c1d27688df72f77aad78747bf1a9cf9d41fdbafb896c2615db8917"
+   "vc": 249,
+   "vn": "14.35.0",
+   "f": "vankyo-249.ozk",
+   "boy": 867905,
+   "sha": "ba092234adb090d1d6a26cb475e066f39f94d21fe041dc235b9f18935ad2e314"
   }
  },
  "min": 19,
  "not": [
-  "Arka plan: bir manzara, bir hava ve gökyüzü resmi; yumuşak geçiş; ay gerçek evresinde"
+  "Kod artık APK kurmadan yenilenir, teybin beyni sayfası, Android Auto için normal bağlanma denemesi, TV düzeltmeleri"
  ]
 }

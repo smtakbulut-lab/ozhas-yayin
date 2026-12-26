@@ -1,6 +1,6 @@
 {
- "n": 24302,
- "v": "14.26.0",
+ "n": 24303,
+ "v": "14.26.1",
  "apk": {
   "genel": {
    "vc": 243,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "TV yeni görünüm (Ufuk) ve Özhas fragmanları"
+  "Teyp güncellemesi: bozuk inen dosya kendiliğinden yeniden alınır"
  ]
 }

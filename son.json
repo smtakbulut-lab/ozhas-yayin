@@ -1,20 +1,20 @@
 {
- "n": 24401,
- "v": "14.28.0",
+ "n": 24501,
+ "v": "14.28.1",
  "apk": {
   "genel": {
-   "vc": 244,
-   "vn": "14.28.0",
-   "f": "genel-244.ozk",
+   "vc": 245,
+   "vn": "14.28.1",
+   "f": "genel-245.ozk",
    "boy": 789770,
-   "sha": "5a0a7262eef20040f754162d6c31a6c2203e857e1c8fb128465f5a851693b7d2"
+   "sha": "07a7745894a772d1d0058f26692a37c954f2b5b961d92c1d7d3a504e65dc7e72"
   },
   "teyp": {
-   "vc": 244,
-   "vn": "14.28.0",
-   "f": "teyp-244.ozk",
-   "boy": 18754720,
-   "sha": "94264828208468e024579d3bd6d1377ee23f175cb434f6698b06fe51d5ca8cd1"
+   "vc": 245,
+   "vn": "14.28.1",
+   "f": "teyp-245.ozk",
+   "boy": 18758816,
+   "sha": "ed0e55b83926e1ceab07e5f9500f986000ceebfb9254cce35ad11655b1005cf1"
   },
   "telefon": {
    "vc": 232,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Canlı yayında ön bellek (yeni uygulama ile), trafik daha erken gelir, TV sayfası yeni görünümde kalır"
+  "İnternet kapalıyken telefon müziği Bluetooth üzerinden yönetilir (yeni uygulama ile)"
  ]
 }

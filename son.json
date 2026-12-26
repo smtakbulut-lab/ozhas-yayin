@@ -1,6 +1,6 @@
 {
- "n": 24901,
- "v": "14.35.0",
+ "n": 24902,
+ "v": "14.35.1",
  "apk": {
   "genel": {
    "vc": 249,
@@ -40,6 +40,7 @@
  },
  "min": 19,
  "not": [
-  "Kod artık APK kurmadan yenilenir, teybin beyni sayfası, Android Auto için normal bağlanma denemesi, TV düzeltmeleri"
+  "Samsung: Özhas fragmanları açılıyor",
+  "Ana menüdeki kutular: beIN Sports 1, son izlenenler, yeniler"
  ]
 }

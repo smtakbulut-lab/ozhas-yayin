@@ -1,6 +1,6 @@
 {
- "n": 24501,
- "v": "14.28.1",
+ "n": 24502,
+ "v": "14.28.2",
  "apk": {
   "genel": {
    "vc": 245,
@@ -40,6 +40,6 @@
  },
  "min": 19,
  "not": [
-  "İnternet kapalıyken telefon müziği Bluetooth üzerinden yönetilir (yeni uygulama ile)"
+  "Teyp: gösterge ekranı yenilendi, yol dönüşe göre kıvrılır"
  ]
 }

@@ -1,6 +1,6 @@
 {
- "n": 25105,
- "v": "14.43.0",
+ "n": 25106,
+ "v": "14.44.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -40,8 +40,8 @@
  },
  "min": 19,
  "not": [
-  "Teyp: ana ekranda bölge, gündem, ekonomi ve dünya haberleri; hoparlöre basınca sırayla okunur, şehir değişince yenilenir",
-  "Ekspertiz: 60–100 güç ölçümü artık kaçırmıyor, neden olmadığını da yazıyor",
-  "Android Auto: Bağlan ve Bağlantıyı kes telefona haber verir (telefonda 14.43.0 ister)"
+  "Teypte film ekranı televizyonlardaki yeni görünüme geçti",
+  "Teypte bütün düğmeler tek renk",
+  "Kontak kapanınca Android Auto kendisi kapanıyor"
  ]
 }

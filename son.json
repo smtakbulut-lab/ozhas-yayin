@@ -1,6 +1,6 @@
 {
- "n": 25402,
- "v": "14.48.1",
+ "n": 25403,
+ "v": "14.49.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -40,7 +40,10 @@
  },
  "min": 19,
  "not": [
-  "Film bilgileri, afişler ve ebeveyn kodu yeniden çalışıyor",
-  "Televizyonun Şimdi sırasında artık kanal yok"
+  "Ana sayfa kendini yeniler: yeni gelenler, yeni bölümler ve son izlediklerin önde, kanallar kalktı",
+  "Samsung menüsünde kaldığın yer, yeni gelenler ve platform adı",
+  "Arkaya alıp dönünce film kaldığı yerden sürer",
+  "Telefonda Ev sayfası: kombinin günlük derecesi ve Cosa",
+  "Teyp haberlerinde kombi uyarısı"
  ]
 }

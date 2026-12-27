@@ -1,6 +1,6 @@
 {
- "n": 25301,
- "v": "14.47.0",
+ "n": 25401,
+ "v": "14.48.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -17,11 +17,11 @@
    "sha": "be881d5d30c2fe5450971e36e674e2a02d426e3dbd7bd85faa13b5c6b03d4897"
   },
   "telefon": {
-   "vc": 253,
-   "vn": "14.47.0",
-   "f": "telefon-253.ozk",
+   "vc": 254,
+   "vn": "14.48.0",
+   "f": "telefon-254.ozk",
    "boy": 941636,
-   "sha": "9dc26a041e6924ca5a7724885321ba74f861e9531160d68a0bbf8e548b03b3f3"
+   "sha": "4105f66787a01955c952c5f6084b3aeb8f08c0d31fca0a68a11666e8492064a4"
   },
   "onvo": {
    "vc": 251,
@@ -40,7 +40,7 @@
  },
  "min": 19,
  "not": [
-  "Yeni izleme ekranı: oynat ve durdur ortada, telefon ve teyp aynı görünüyor",
-  "Televizyonda durdurunca ve beklerken ortada simge"
+  "Filmden kısa süre çıkıp dönünce kaldığı yerden sürüyor, televizyonda da",
+  "Telefonun sayfaları televizyonlarla aynı görünümde"
  ]
 }

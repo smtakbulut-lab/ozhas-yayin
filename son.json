@@ -1,6 +1,6 @@
 {
- "n": 24905,
- "v": "14.37.1",
+ "n": 24906,
+ "v": "14.38.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -40,7 +40,8 @@
  },
  "min": 19,
  "not": [
-  "Televizyon: hava durumu alınamazsa televizyon artık durmadan yeniden istemiyor, 10 dakikada bir deniyor.",
-  "Televizyon: hava durumu alınamazsa televizyon artık durmadan yeniden istemiyor, 10 dakikada bir deniyor."
+  "Onvo ve projeksiyon: sayfa artık kaymıyor, menü ve hesap ekranı hep yerinde.",
+  "Ana sayfa bu iki ekranda daha hafif çalışıyor.",
+  "Film ve dizide tek Dil düğmesi, baştan başlat, izlendi işareti ve kalan dakika."
  ]
 }

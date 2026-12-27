@@ -1,6 +1,6 @@
 {
- "n": 25201,
- "v": "14.46.0",
+ "n": 25301,
+ "v": "14.47.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -17,11 +17,11 @@
    "sha": "be881d5d30c2fe5450971e36e674e2a02d426e3dbd7bd85faa13b5c6b03d4897"
   },
   "telefon": {
-   "vc": 252,
-   "vn": "14.46.0",
-   "f": "telefon-252.ozk",
-   "boy": 933444,
-   "sha": "45e97faf26b1938b22ee49141b1a581d70e076d2e2bf15c7b85ce54e655b3a09"
+   "vc": 253,
+   "vn": "14.47.0",
+   "f": "telefon-253.ozk",
+   "boy": 941636,
+   "sha": "9dc26a041e6924ca5a7724885321ba74f861e9531160d68a0bbf8e548b03b3f3"
   },
   "onvo": {
    "vc": 251,
@@ -40,7 +40,7 @@
  },
  "min": 19,
  "not": [
-  "Telefonda uygulamadan çıkıp dönünce yayın kaldığı yerden açılıyor",
-  "Telefon da sunucu boşalınca yayını kendisi açıyor"
+  "Yeni izleme ekranı: oynat ve durdur ortada, telefon ve teyp aynı görünüyor",
+  "Televizyonda durdurunca ve beklerken ortada simge"
  ]
 }

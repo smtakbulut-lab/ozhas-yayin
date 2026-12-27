@@ -1,6 +1,6 @@
 {
- "n": 25106,
- "v": "14.44.0",
+ "n": 25107,
+ "v": "14.45.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -40,8 +40,7 @@
  },
  "min": 19,
  "not": [
-  "Teypte film ekranı televizyonlardaki yeni görünüme geçti",
-  "Teypte bütün düğmeler tek renk",
-  "Kontak kapanınca Android Auto kendisi kapanıyor"
+  "Başka ekrandan geçerken soru sorulmuyor, yayın kendisi açılıyor",
+  "Sunucu eski yayını geç bırakırsa ekran bekleyip kendisi açıyor"
  ]
 }

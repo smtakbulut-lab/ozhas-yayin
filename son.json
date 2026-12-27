@@ -1,6 +1,6 @@
 {
- "n": 24903,
- "v": "14.35.2",
+ "n": 24904,
+ "v": "14.37.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -40,7 +40,8 @@
  },
  "min": 19,
  "not": [
-  "Bekçi: açılmayan ya da donan yayını Özhas kendisi düzeltir",
-  "Samsung: fragmandan sonra yayınlar açılmıyordu, düzeldi"
+  "Televizyonun yeni ana ekranı: solda menü, saate ve havaya göre manzara",
+  "Film adları kendi renginde, altyazı ve bilgi kutusu yenilendi",
+  "Kaldığın yerden: Samsung ana menüsünde de görünür"
  ]
 }

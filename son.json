@@ -1,6 +1,6 @@
 {
- "n": 24906,
- "v": "14.38.0",
+ "n": 25101,
+ "v": "14.39.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -24,11 +24,11 @@
    "sha": "07d64292461459fc37e4ccc06d9bec06ced3d6409ffa0e3f1c0cf6e83b2641b8"
   },
   "onvo": {
-   "vc": 249,
-   "vn": "14.35.0",
-   "f": "onvo-249.ozk",
-   "boy": 867905,
-   "sha": "80181771920766e7d36a1c7c8f9a245905813b3d51883807f1a4297abf4ad9ae"
+   "vc": 251,
+   "vn": "14.39.0",
+   "f": "onvo-251.ozk",
+   "boy": 908801,
+   "sha": "dc7a68a6de992224249d55aa85f190c1e030d57378c68881048791e9be9da849"
   },
   "vankyo": {
    "vc": 249,
@@ -40,8 +40,8 @@
  },
  "min": 19,
  "not": [
-  "Onvo ve projeksiyon: sayfa artık kaymıyor, menü ve hesap ekranı hep yerinde.",
-  "Ana sayfa bu iki ekranda daha hafif çalışıyor.",
-  "Film ve dizide tek Dil düğmesi, baştan başlat, izlendi işareti ve kalan dakika."
+  "Onvo: yeni ana ekran, açık/kapalı ayarı ile.",
+  "Samsung ana menüsündeki sıra yeni sürümde hemen yenilenir.",
+  "Profil düzenleme yarım kalırsa dönüşte Kim izliyor açılır."
  ]
 }

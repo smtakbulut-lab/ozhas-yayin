@@ -1,6 +1,6 @@
 {
- "n": 25104,
- "v": "14.42.0",
+ "n": 25105,
+ "v": "14.43.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -40,7 +40,8 @@
  },
  "min": 19,
  "not": [
-  "Araç › Karne › Ekspertiz: motorun puanı, güç, nefes, yakıt, soğutma, akü",
-  "Rehberli test: beş adımda kendisi ölçer"
+  "Teyp: ana ekranda bölge, gündem, ekonomi ve dünya haberleri; hoparlöre basınca sırayla okunur, şehir değişince yenilenir",
+  "Ekspertiz: 60–100 güç ölçümü artık kaçırmıyor, neden olmadığını da yazıyor",
+  "Android Auto: Bağlan ve Bağlantıyı kes telefona haber verir (telefonda 14.43.0 ister)"
  ]
 }

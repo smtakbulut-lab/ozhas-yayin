@@ -1,6 +1,6 @@
 {
- "n": 25103,
- "v": "14.41.0",
+ "n": 25104,
+ "v": "14.42.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -40,8 +40,7 @@
  },
  "min": 19,
  "not": [
-  "Yayın seni izler: başka odada film açınca öbür ekran kendisi kapanır, soru sorulmaz.",
-  "Film açılırken önceki yayının kapanması beklenir, sonra kendisi açılır.",
-  "Çocuk profilinde yalnız çocuk içerikleri görünür. Uzun film adları kesilmez."
+  "Araç › Karne › Ekspertiz: motorun puanı, güç, nefes, yakıt, soğutma, akü",
+  "Rehberli test: beş adımda kendisi ölçer"
  ]
 }

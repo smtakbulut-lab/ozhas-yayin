@@ -1,6 +1,6 @@
 {
- "n": 25107,
- "v": "14.45.0",
+ "n": 25201,
+ "v": "14.46.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -17,11 +17,11 @@
    "sha": "be881d5d30c2fe5450971e36e674e2a02d426e3dbd7bd85faa13b5c6b03d4897"
   },
   "telefon": {
-   "vc": 232,
-   "vn": "14.10.0",
-   "f": "telefon-232.ozk",
-   "boy": 555489,
-   "sha": "07d64292461459fc37e4ccc06d9bec06ced3d6409ffa0e3f1c0cf6e83b2641b8"
+   "vc": 252,
+   "vn": "14.46.0",
+   "f": "telefon-252.ozk",
+   "boy": 933444,
+   "sha": "45e97faf26b1938b22ee49141b1a581d70e076d2e2bf15c7b85ce54e655b3a09"
   },
   "onvo": {
    "vc": 251,
@@ -40,7 +40,7 @@
  },
  "min": 19,
  "not": [
-  "Başka ekrandan geçerken soru sorulmuyor, yayın kendisi açılıyor",
-  "Sunucu eski yayını geç bırakırsa ekran bekleyip kendisi açıyor"
+  "Telefonda uygulamadan çıkıp dönünce yayın kaldığı yerden açılıyor",
+  "Telefon da sunucu boşalınca yayını kendisi açıyor"
  ]
 }

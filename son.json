@@ -1,6 +1,6 @@
 {
- "n": 24904,
- "v": "14.37.0",
+ "n": 24905,
+ "v": "14.37.1",
  "apk": {
   "genel": {
    "vc": 249,
@@ -40,8 +40,7 @@
  },
  "min": 19,
  "not": [
-  "Televizyonun yeni ana ekranı: solda menü, saate ve havaya göre manzara",
-  "Film adları kendi renginde, altyazı ve bilgi kutusu yenilendi",
-  "Kaldığın yerden: Samsung ana menüsünde de görünür"
+  "Televizyon: hava durumu alınamazsa televizyon artık durmadan yeniden istemiyor, 10 dakikada bir deniyor.",
+  "Televizyon: hava durumu alınamazsa televizyon artık durmadan yeniden istemiyor, 10 dakikada bir deniyor."
  ]
 }

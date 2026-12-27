@@ -1,6 +1,6 @@
 {
- "n": 25101,
- "v": "14.39.0",
+ "n": 25102,
+ "v": "14.40.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -40,8 +40,8 @@
  },
  "min": 19,
  "not": [
-  "Onvo: yeni ana ekran, açık/kapalı ayarı ile.",
-  "Samsung ana menüsündeki sıra yeni sürümde hemen yenilenir.",
-  "Profil düzenleme yarım kalırsa dönüşte Kim izliyor açılır."
+  "Film açılırken önceki yayının kapanması beklenir, sonra kendisi açılır; profil değişince eski yayın hemen kapanır.",
+  "Çocuk profilinde yalnız çocuk içerikleri görünür. Uzun film adları kesilmez.",
+  "Araç: arıza defteri, motor durumu ve NOx kaydı için Durunca sil."
  ]
 }

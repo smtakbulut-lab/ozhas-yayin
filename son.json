@@ -1,6 +1,6 @@
 {
- "n": 25401,
- "v": "14.48.0",
+ "n": 25402,
+ "v": "14.48.1",
  "apk": {
   "genel": {
    "vc": 249,
@@ -40,7 +40,7 @@
  },
  "min": 19,
  "not": [
-  "Filmden kısa süre çıkıp dönünce kaldığı yerden sürüyor, televizyonda da",
-  "Telefonun sayfaları televizyonlarla aynı görünümde"
+  "Film bilgileri, afişler ve ebeveyn kodu yeniden çalışıyor",
+  "Televizyonun Şimdi sırasında artık kanal yok"
  ]
 }

@@ -1,6 +1,6 @@
 {
- "n": 25501,
- "v": "14.51.0",
+ "n": 25601,
+ "v": "14.52.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -10,11 +10,11 @@
    "sha": "cffbdeead8ff4cc9aa32ecbecd3cc1bd0f34d3b9e97ba68ccf2676fa7c63899f"
   },
   "teyp": {
-   "vc": 255,
-   "vn": "14.51.0",
-   "f": "teyp-255.ozk",
-   "boy": 18968154,
-   "sha": "c86b5d14e4ebe79af36f5a5163ed2f0084024032ce8ad8417bcf1d8e50984d9c"
+   "vc": 256,
+   "vn": "14.52.0",
+   "f": "teyp-256.ozk",
+   "boy": 18980442,
+   "sha": "d013f854d9aac775b5ae3e227f5ec22da55f694fb920deb3367b1a056e3a7a74"
   },
   "telefon": {
    "vc": 255,
@@ -40,9 +40,9 @@
  },
  "min": 19,
  "not": [
-  "Türkiye haritası internetsiz açılır: telefonda Özhas › Araç › Türkiye haritası › İndir (evde, Wi-Fi). Arabaya binince teybe kendisi geçer",
-  "Sürekli gelen NOx kaydı (P1070, P2211) çalıştırınca kendiliğinden silinir. Başka arıza varsa dokunulmaz, gösterilir",
-  "Yol tarifi okları her dönüş için ayrı",
-  "Teypte ve telefonda uygulamayı da kur (harita için gerekli)"
+  "Teyp: geri viteste radyo kapanmaz, ses kilitlenirse ikinci yoldan sürer",
+  "Telefon: film ve dizi listeleri için yeni pencere",
+  "Ev: kombi derecesi türüne, yalıtıma ve şehre göre",
+  "Ayarlar: Bağlantı testi"
  ]
 }

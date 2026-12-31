@@ -1,6 +1,6 @@
 {
- "n": 25404,
- "v": "14.50.0",
+ "n": 25501,
+ "v": "14.51.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -10,18 +10,18 @@
    "sha": "cffbdeead8ff4cc9aa32ecbecd3cc1bd0f34d3b9e97ba68ccf2676fa7c63899f"
   },
   "teyp": {
-   "vc": 254,
-   "vn": "14.50.0",
-   "f": "teyp-254.ozk",
-   "boy": 18947612,
-   "sha": "847f544ccd4c84fce2cb4071b90ea027600a76c9bab04666f93b26df059d1520"
+   "vc": 255,
+   "vn": "14.51.0",
+   "f": "teyp-255.ozk",
+   "boy": 18968154,
+   "sha": "c86b5d14e4ebe79af36f5a5163ed2f0084024032ce8ad8417bcf1d8e50984d9c"
   },
   "telefon": {
-   "vc": 254,
-   "vn": "14.48.0",
-   "f": "telefon-254.ozk",
-   "boy": 941636,
-   "sha": "4105f66787a01955c952c5f6084b3aeb8f08c0d31fca0a68a11666e8492064a4"
+   "vc": 255,
+   "vn": "14.51.0",
+   "f": "telefon-255.ozk",
+   "boy": 990913,
+   "sha": "10a352b743f550bb9d28366721438377205443ee2557111a2876a515955a267d"
   },
   "onvo": {
    "vc": 251,
@@ -40,10 +40,9 @@
  },
  "min": 19,
  "not": [
-  "Teybin sesi tek elden: geri vitesten sonra şarkı sürer, çal tuşu Bluetooth sayfasını açmaz (teyp uygulamasını da kur)",
-  "Arıza kaydı giderken de silinir: yalnız NOx, sabit hızda. Lamba yanmadan bekleyen arızaya da bakılır",
-  "Hız uyarısı aynı yolda bir kez",
-  "4K görüntüyü gösteremeyen ekranda filmin Full HD sürümü kendiliğinden açılır",
-  "Telefonda Android Auto izni için adım adım yol"
+  "Türkiye haritası internetsiz açılır: telefonda Özhas › Araç › Türkiye haritası › İndir (evde, Wi-Fi). Arabaya binince teybe kendisi geçer",
+  "Sürekli gelen NOx kaydı (P1070, P2211) çalıştırınca kendiliğinden silinir. Başka arıza varsa dokunulmaz, gösterilir",
+  "Yol tarifi okları her dönüş için ayrı",
+  "Teypte ve telefonda uygulamayı da kur (harita için gerekli)"
  ]
 }

@@ -1,6 +1,6 @@
 {
- "n": 25403,
- "v": "14.49.0",
+ "n": 25404,
+ "v": "14.50.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -10,11 +10,11 @@
    "sha": "cffbdeead8ff4cc9aa32ecbecd3cc1bd0f34d3b9e97ba68ccf2676fa7c63899f"
   },
   "teyp": {
-   "vc": 250,
-   "vn": "14.36.0",
-   "f": "teyp-250.ozk",
-   "boy": 18857367,
-   "sha": "be881d5d30c2fe5450971e36e674e2a02d426e3dbd7bd85faa13b5c6b03d4897"
+   "vc": 254,
+   "vn": "14.50.0",
+   "f": "teyp-254.ozk",
+   "boy": 18947612,
+   "sha": "847f544ccd4c84fce2cb4071b90ea027600a76c9bab04666f93b26df059d1520"
   },
   "telefon": {
    "vc": 254,
@@ -40,10 +40,10 @@
  },
  "min": 19,
  "not": [
-  "Ana sayfa kendini yeniler: yeni gelenler, yeni bölümler ve son izlediklerin önde, kanallar kalktı",
-  "Samsung menüsünde kaldığın yer, yeni gelenler ve platform adı",
-  "Arkaya alıp dönünce film kaldığı yerden sürer",
-  "Telefonda Ev sayfası: kombinin günlük derecesi ve Cosa",
-  "Teyp haberlerinde kombi uyarısı"
+  "Teybin sesi tek elden: geri vitesten sonra şarkı sürer, çal tuşu Bluetooth sayfasını açmaz (teyp uygulamasını da kur)",
+  "Arıza kaydı giderken de silinir: yalnız NOx, sabit hızda. Lamba yanmadan bekleyen arızaya da bakılır",
+  "Hız uyarısı aynı yolda bir kez",
+  "4K görüntüyü gösteremeyen ekranda filmin Full HD sürümü kendiliğinden açılır",
+  "Telefonda Android Auto izni için adım adım yol"
  ]
 }

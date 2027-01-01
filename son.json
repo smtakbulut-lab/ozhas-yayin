@@ -10,14 +10,15 @@
   ]
  },
  "kod": {
-  "vc": 15,
-  "vn": "0.97",
-  "f": "kod-15.ozk",
-  "boy": 437172,
-  "sha": "90c3b7e8cb65b67914d02ac37de61489162246e9e01997a37d2171389059ba1b",
+  "vc": 16,
+  "vn": "0.98",
+  "f": "kod-16.ozk",
+  "boy": 1612701,
+  "sha": "4d4000c92c5b5b221322837736ed1003bb73a836414acf11b5ab19188c667eb3",
   "not": [
-   "ÖzhasOS'u yeni adıyla tanır, 'ne durumda' diye sorunca son durumu söyler",
-   "Hızlı, eksik harfli ve devrik yazını da anlar"
+   "Video düzenleme: kes, birleştir, sesi kapat, aydınlat, güzelleştir; yazıyla da söyleyebilirsin",
+   "Kod yazabilir misin gibi sorularda eski kayıtları dökme hatası giderildi",
+   "Claude ya da ChatGPT uygulamasında kopyaladığın cevabı dönünce kendisi alır"
   ]
  }
 }

@@ -11,14 +11,14 @@
   ]
  },
  "kod": {
-  "vc": 6,
-  "vn": "0.6",
-  "f": "kod-6.ozk",
-  "boy": 330062,
-  "sha": "a5012661eabe60ff012d20469bc87fe359f20e51cd4643e16d2a622436746b4f",
+  "vc": 7,
+  "vn": "0.6.1",
+  "f": "kod-7.ozk",
+  "boy": 332306,
+  "sha": "7664986dca6203da05c5dff093f16c891c2da786f14d69cef3437283b4f56761",
   "not": [
-   "Fotoğrafı telefonda güzelleştirir: resim ekle, güzelleştir yaz",
-   "Code'a uzun sohbet yerine kısa özet gider"
+   "NVIDIA bağlanırken cevap veren modeli kendisi bulur",
+   "Mistral artık ücretli olarak görünür"
   ]
  }
 }

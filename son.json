@@ -11,14 +11,15 @@
   ]
  },
  "kod": {
-  "vc": 24,
-  "vn": "1.6",
-  "f": "kod-24.ozk",
-  "boy": 7827463,
-  "sha": "b717796fe3c8a73ed146a9de33c99ad7b35da69da97cb7cee258b4b9076f2da3",
+  "vc": 25,
+  "vn": "1.7",
+  "f": "kod-25.ozk",
+  "boy": 7832722,
+  "sha": "173f443ad07d262aa0f972185263bf8c3dc4a6a11bc92d015d2aa0a646f800b4",
   "not": [
-   "Eski hafızamı geri getir: önceki konuşmalar ve yapay zekâ anahtarları tek dokunuşla",
-   "Yeniden kurulumda her şey kendiliğinden gelir"
+   "Ekran görüntüsü çekince eklemek ister misin diye sorar",
+   "İki kez görünen kayıtlar temizlenir",
+   "Neyi yapabildiğini doğru söyler"
   ]
  }
 }

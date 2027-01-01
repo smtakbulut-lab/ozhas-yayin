@@ -1,13 +1,13 @@
 {
  "launcher": {
-  "vc": 215,
-  "vn": "2.8",
-  "f": "launcher-215.ozk",
-  "boy": 8457682,
-  "sha": "b90b16bb3ff2f8638fbdfb5020db6af88887ce81ffea8ecbc20b0626b285785e",
+  "vc": 217,
+  "vn": "2.9",
+  "f": "launcher-217.ozk",
+  "boy": 8462606,
+  "sha": "c508bb2ed23b2f9cf79c4ecef75b7f8b6bbdb389f9c244664fba01f3fa1e6d02",
   "not": [
-   "Havaya göre temasında açık havada on dakikada bir yeni manzara",
-   "Akşam Gün batımı, gece Kutup ışığı ve Golf da sıraya girer"
+   "Kontrol sayfası: araç, ev, hızlı ayarlar ve izinler tek yerde",
+   "Ana sayfada saatin yanındaki çarka dokun"
   ]
  },
  "kod": {

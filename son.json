@@ -11,14 +11,15 @@
   ]
  },
  "kod": {
-  "vc": 9,
-  "vn": "0.6.3",
-  "f": "kod-9.ozk",
-  "boy": 337726,
-  "sha": "92dee9d2dcaac4dcb6956cad4986e29f2963c2d461a1312f31cbd7da5d22d947",
+  "vc": 10,
+  "vn": "0.7",
+  "f": "kod-10.ozk",
+  "boy": 379272,
+  "sha": "0c7fcd4d4645a517b4927a4a03565274baeb035b2de0a5b4d84f02551415e301",
   "not": [
-   "Resmin altında Gemini, ChatGPT ve Google Fotoğraflar",
-   "Arka plan silme ve resmi değiştirme isteğini onlara hazır götürür"
+   "Bilgisayardan kullan: kendi sunucunla, her yerden, tarayıcıdan",
+   "Code'a gönder artık yapıştırmadan gider, cevabı kendiliğinden gelir",
+   "Gereksiz görüş ayrılığı soruları azaldı"
   ]
  }
 }

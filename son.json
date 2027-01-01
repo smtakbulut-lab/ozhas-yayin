@@ -10,13 +10,14 @@
   ]
  },
  "kod": {
-  "vc": 14,
-  "vn": "0.96",
-  "f": "kod-14.ozk",
-  "boy": 434563,
-  "sha": "849f16d242c86d47aafcab6b1f213f75906a58edb55e85e7191570ba29e48727",
+  "vc": 15,
+  "vn": "0.97",
+  "f": "kod-15.ozk",
+  "boy": 437172,
+  "sha": "90c3b7e8cb65b67914d02ac37de61489162246e9e01997a37d2171389059ba1b",
   "not": [
-   "Uzun soruyu almayan motora kısaltıp yeniden sorar; Groq hatası bundan"
+   "ÖzhasOS'u yeni adıyla tanır, 'ne durumda' diye sorunca son durumu söyler",
+   "Hızlı, eksik harfli ve devrik yazını da anlar"
   ]
  }
 }

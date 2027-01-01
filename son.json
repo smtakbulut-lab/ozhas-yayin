@@ -11,15 +11,15 @@
   ]
  },
  "kod": {
-  "vc": 16,
-  "vn": "0.98",
-  "f": "kod-16.ozk",
-  "boy": 1612701,
-  "sha": "4d4000c92c5b5b221322837736ed1003bb73a836414acf11b5ab19188c667eb3",
+  "vc": 17,
+  "vn": "0.99",
+  "f": "kod-17.ozk",
+  "boy": 1635951,
+  "sha": "9af1b58ab5f1b2af25bab6d104fec62cc0e22049bc4a88ee4b730e021375aa7f",
   "not": [
-   "Video düzenleme: kes, birleştir, sesi kapat, aydınlat, güzelleştir; yazıyla da söyleyebilirsin",
-   "Kod yazabilir misin gibi sorularda eski kayıtları dökme hatası giderildi",
-   "Claude ya da ChatGPT uygulamasında kopyaladığın cevabı dönünce kendisi alır"
+   "Atölye: küçük uygulamaları KOD yazar, dener, hatasını düzeltir",
+   "İşler sayfası: onayını bekleyen, süren, tamamlanan",
+   "Başla deyince iş Code'a gider; uydurma menü adlarında uyarır"
   ]
  }
 }

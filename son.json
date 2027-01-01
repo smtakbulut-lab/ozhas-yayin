@@ -11,14 +11,14 @@
   ]
  },
  "kod": {
-  "vc": 19,
-  "vn": "1.1",
-  "f": "kod-19.ozk",
-  "boy": 7804720,
-  "sha": "e5b78948eed5fa28a0ddf2306d3a8fe86e608de1e32964f548df5242bfdbfd99",
+  "vc": 20,
+  "vn": "1.2",
+  "f": "kod-20.ozk",
+  "boy": 7806656,
+  "sha": "3527e332fbc4cda1c8e02e59de130def7282ca6c974368c8dab93176bb7f938d",
   "not": [
-   "Gerçek Python içinde: betik yazar, dener, düzeltir",
-   "Kod düzenleyici: uygulamanın kodunu aç, değiştir, çalıştır"
+   "Hakkı dolan yapay zekâ dinlenir, sıradaki sürdürür",
+   "Hangisine geçtiğini kısa bildirimle söyler"
   ]
  }
 }

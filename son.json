@@ -11,14 +11,15 @@
   ]
  },
  "kod": {
-  "vc": 12,
-  "vn": "0.9",
-  "f": "kod-12.ozk",
-  "boy": 419256,
-  "sha": "fc7a29666f6dd268ba4295c84c0faa37da8168fadc5344d1cf8a62f79924b5d8",
+  "vc": 13,
+  "vn": "0.95",
+  "f": "kod-13.ozk",
+  "boy": 433770,
+  "sha": "32f95e1bd044796f2a3c08bc92e14708bcf3f32849d1feb9ef0c33549536da8d",
   "not": [
-   "Code ile eski konuşmaların ve kaldığımız yer artık KOD'da: \"Nerede kaldık\" diye sor",
-   "Code'un sorularını KOD içinden cevapla, hepsi tek pakette gider"
+   "İzinler ve bağlantılar tek sayfada: Hepsini aç de, sırayla onayla",
+   "Bilgisayar bağlantısını KOD kendisi kurar, sen yalnız Cloudflare'de onaylarsın",
+   "Özhas kayıtlarını okuma izni tek dokunuş"
   ]
  }
 }

@@ -10,15 +10,13 @@
   ]
  },
  "kod": {
-  "vc": 13,
-  "vn": "0.95",
-  "f": "kod-13.ozk",
-  "boy": 433770,
-  "sha": "32f95e1bd044796f2a3c08bc92e14708bcf3f32849d1feb9ef0c33549536da8d",
+  "vc": 14,
+  "vn": "0.96",
+  "f": "kod-14.ozk",
+  "boy": 434563,
+  "sha": "849f16d242c86d47aafcab6b1f213f75906a58edb55e85e7191570ba29e48727",
   "not": [
-   "İzinler ve bağlantılar tek sayfada: Hepsini aç de, sırayla onayla",
-   "Bilgisayar bağlantısını KOD kendisi kurar, sen yalnız Cloudflare'de onaylarsın",
-   "Özhas kayıtlarını okuma izni tek dokunuş"
+   "Uzun soruyu almayan motora kısaltıp yeniden sorar; Groq hatası bundan"
   ]
  }
 }

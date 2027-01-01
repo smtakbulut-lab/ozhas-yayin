@@ -11,15 +11,14 @@
   ]
  },
  "kod": {
-  "vc": 2,
-  "vn": "0.2",
-  "f": "kod-2.ozk",
-  "boy": 283038,
-  "sha": "668c1bc1260a08d2564520c74a04126bf4267fd99d4a95790f20e40daff4144e",
+  "vc": 3,
+  "vn": "0.3",
+  "f": "kod-3.ozk",
+  "boy": 284306,
+  "sha": "a028599cdbdbedb34968358c7ffb3b67c2b603b0940ee859fd240a3e4fa8bee6",
   "not": [
-   "Artık burada karşılıklı konuşuyoruz, başka sayfaya gitmiyor",
-   "Hesap bağla: Gemini ya da Groq ile ücretsiz",
-   "Konuştukça öğreniyor, güncellemeler kendiliğinden kuruluyor"
+   "Gemini bağlanma hatası düzeldi",
+   "Selam ve nasılsın gibi sözlere de cevap veriyor"
   ]
  }
 }

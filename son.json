@@ -11,15 +11,16 @@
   ]
  },
  "kod": {
-  "vc": 26,
-  "vn": "1.8",
-  "f": "kod-26.ozk",
-  "boy": 7873303,
-  "sha": "199343af580c5f9c119899bbd94f10ca7933f269760513e6b02d2fe3f6d74822",
+  "vc": 27,
+  "vn": "1.9",
+  "f": "kod-27.ozk",
+  "boy": 9972362,
+  "sha": "ddd6b2c7b5a960a819f2d7704757d97eeb05834820fc04b7f4a8ff15d2e9539a",
   "not": [
-   "İnternette arar, baktığı yerleri gösterir",
-   "Bağlı yapay zekâları sınava sokar, işi iyi bilene verir",
-   "Yazılım bilgisi eklendi; APK işini ustaya kendisi götürür"
+   "Resimden animasyon: 12 efekt, 5 kamera hareketi, üstüne yazı; video olarak kaydolur",
+   "Karakalem, çizgi film, yağlı boya, sulu boya, nostalji, sinema",
+   "Arka plan: bulanık, siyah beyaz, renkli ya da saydam; arkaya yeni sahne",
+   "Yeni resim çizme: bana ... çiz"
   ]
  }
 }

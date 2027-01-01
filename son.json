@@ -1,6 +1,6 @@
 {
- "n": 25601,
- "v": "14.52.0",
+ "n": 25701,
+ "v": "14.53.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -17,11 +17,11 @@
    "sha": "d013f854d9aac775b5ae3e227f5ec22da55f694fb920deb3367b1a056e3a7a74"
   },
   "telefon": {
-   "vc": 255,
-   "vn": "14.51.0",
-   "f": "telefon-255.ozk",
-   "boy": 990913,
-   "sha": "10a352b743f550bb9d28366721438377205443ee2557111a2876a515955a267d"
+   "vc": 257,
+   "vn": "14.53.0",
+   "f": "telefon-257.ozk",
+   "boy": 1007297,
+   "sha": "0a076f06b2faa97b3b5e4c803840f66a60b885b83b1d877228ec78d6aad2dfbb"
   },
   "onvo": {
    "vc": 251,
@@ -40,9 +40,8 @@
  },
  "min": 19,
  "not": [
-  "Teyp: geri viteste radyo kapanmaz, ses kilitlenirse ikinci yoldan sürer",
-  "Telefon: film ve dizi listeleri için yeni pencere",
-  "Ev: kombi derecesi türüne, yalıtıma ve şehre göre",
-  "Ayarlar: Bağlantı testi"
+  "Telefon: Buraya al tuşu, öbür ekranı kapatıp filmi telefonda açar",
+  "Samsung ana menüsü: kanal yerine sana özel film ve diziler",
+  "Uyku: süre ya da bölüm bitince, artık seçiliyor"
  ]
 }

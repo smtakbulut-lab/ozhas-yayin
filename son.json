@@ -1,13 +1,13 @@
 {
  "launcher": {
-  "vc": 209,
-  "vn": "2.4",
-  "f": "launcher-209.ozk",
-  "boy": 8229502,
-  "sha": "2c314de988b6fddd0659a70a2995402513da4ce3d6343e048aebd526944be401",
+  "vc": 211,
+  "vn": "2.5",
+  "f": "launcher-211.ozk",
+  "boy": 8234099,
+  "sha": "4825c31ae709d26df8248fa91f1ae35f91e3b3a15e887864349fa78dceb95148",
   "not": [
-   "Arama kutusunda A$ düğmesi: KOD tek dokunuşla açılır",
-   "Ana ekranda kombi ve araba kartı, yolda hız göstergesi"
+   "Hızlandır: tek dokunuşla geçici dosyaları ve kurulmuş APK'ları temizler",
+   "Uygulamalar daha çabuk gelir, işi biten uygulama ekran kapanınca kapatılır"
   ]
  },
  "kod": {

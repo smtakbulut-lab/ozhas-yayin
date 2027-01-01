@@ -11,14 +11,14 @@
   ]
  },
  "kod": {
-  "vc": 21,
-  "vn": "1.3",
-  "f": "kod-21.ozk",
-  "boy": 7809248,
-  "sha": "cf691ab68a0d6756595657603d904a493d06bc36ac326e27804839878291f967",
+  "vc": 22,
+  "vn": "1.4",
+  "f": "kod-22.ozk",
+  "boy": 7818403,
+  "sha": "96c87108092d8ac8fd21cc3ab96da0efa34ca0a9b1276b766d6e4e66f3455778",
   "not": [
-   "Cloudflare yapay zekâsı: anahtar istemeden kendiliğinden bağlanır",
-   "Günlük ücretsiz hakta durur, ücret yazmaz"
+   "Yapay zekâ uygulama projelerinin hafızasını tanır: soruyla ilgili en çok beş kayıt gider",
+   "Hangi kayıtları gördüğü cevabın altında yazar, ayarlardan kapatılır"
   ]
  }
 }

@@ -11,14 +11,14 @@
   ]
  },
  "kod": {
-  "vc": 20,
-  "vn": "1.2",
-  "f": "kod-20.ozk",
-  "boy": 7806656,
-  "sha": "3527e332fbc4cda1c8e02e59de130def7282ca6c974368c8dab93176bb7f938d",
+  "vc": 21,
+  "vn": "1.3",
+  "f": "kod-21.ozk",
+  "boy": 7809248,
+  "sha": "cf691ab68a0d6756595657603d904a493d06bc36ac326e27804839878291f967",
   "not": [
-   "Hakkı dolan yapay zekâ dinlenir, sıradaki sürdürür",
-   "Hangisine geçtiğini kısa bildirimle söyler"
+   "Cloudflare yapay zekâsı: anahtar istemeden kendiliğinden bağlanır",
+   "Günlük ücretsiz hakta durur, ücret yazmaz"
   ]
  }
 }

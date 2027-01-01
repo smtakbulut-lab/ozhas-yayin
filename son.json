@@ -11,16 +11,16 @@
   ]
  },
  "kod": {
-  "vc": 27,
-  "vn": "1.9",
-  "f": "kod-27.ozk",
-  "boy": 9972362,
-  "sha": "ddd6b2c7b5a960a819f2d7704757d97eeb05834820fc04b7f4a8ff15d2e9539a",
+  "vc": 28,
+  "vn": "2.0",
+  "f": "kod-28.ozk",
+  "boy": 10015176,
+  "sha": "0fb9553c701077cdbd453703725d874db5f2212c3acd91e23f1c35468200319e",
   "not": [
-   "Resimden animasyon: 12 efekt, 5 kamera hareketi, üstüne yazı; video olarak kaydolur",
-   "Karakalem, çizgi film, yağlı boya, sulu boya, nostalji, sinema",
-   "Arka plan: bulanık, siyah beyaz, renkli ya da saydam; arkaya yeni sahne",
-   "Yeni resim çizme: bana ... çiz"
+   "Okul: birinci sınıftan doktoraya 525 ders; her saat bir ders, biten sınıfla bilgi sürümü artar",
+   "Seçmeli ders: fotoğrafçılık öğren gibi yaz, sıradaki dersi o olur",
+   "Sınıf bitince öğrendikleriyle kendi uygulamasını yapar",
+   "Animasyonda resmin solması ve karın iz bırakması düzeldi"
   ]
  }
 }

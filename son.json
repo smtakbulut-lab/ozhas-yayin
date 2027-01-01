@@ -11,13 +11,15 @@
   ]
  },
  "kod": {
-  "vc": 1,
-  "vn": "0.1",
-  "f": "kod-1.ozk",
-  "boy": 226496,
-  "sha": "0a3cd0cda3f7948f394a49ea0762a5d6fe71ac0e581cf0c1e9f3673f613190e1",
+  "vc": 2,
+  "vn": "0.2",
+  "f": "kod-2.ozk",
+  "boy": 283038,
+  "sha": "668c1bc1260a08d2564520c74a04126bf4267fd99d4a95790f20e40daff4144e",
   "not": [
-   "İlk sürüm"
+   "Artık burada karşılıklı konuşuyoruz, başka sayfaya gitmiyor",
+   "Hesap bağla: Gemini ya da Groq ile ücretsiz",
+   "Konuştukça öğreniyor, güncellemeler kendiliğinden kuruluyor"
   ]
  }
 }

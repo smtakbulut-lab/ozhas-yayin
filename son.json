@@ -9,5 +9,15 @@
    "Donma düzeltmeleri",
    "Canlı simge renkleri"
   ]
+ },
+ "kod": {
+  "vc": 1,
+  "vn": "0.1",
+  "f": "kod-1.ozk",
+  "boy": 226496,
+  "sha": "0a3cd0cda3f7948f394a49ea0762a5d6fe71ac0e581cf0c1e9f3673f613190e1",
+  "not": [
+   "İlk sürüm"
+  ]
  }
 }

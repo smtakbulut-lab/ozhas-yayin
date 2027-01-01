@@ -11,14 +11,14 @@
   ]
  },
  "kod": {
-  "vc": 18,
-  "vn": "1.0",
-  "f": "kod-18.ozk",
-  "boy": 1906999,
-  "sha": "00ebffa773cc5608645c639200c522a93c3f10aeb4607cb644d6df18b96775b1",
+  "vc": 19,
+  "vn": "1.1",
+  "f": "kod-19.ozk",
+  "boy": 7804720,
+  "sha": "e5b78948eed5fa28a0ddf2306d3a8fe86e608de1e32964f548df5242bfdbfd99",
   "not": [
-   "Claude ustası: zor uygulamaları ve gerçek APK'yı senin üyeliğinle yapar",
-   "Grafik, üç boyut, animasyon ve oyun kitaplıkları içinde"
+   "Gerçek Python içinde: betik yazar, dener, düzeltir",
+   "Kod düzenleyici: uygulamanın kodunu aç, değiştir, çalıştır"
   ]
  }
 }

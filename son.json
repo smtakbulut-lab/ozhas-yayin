@@ -1,6 +1,6 @@
 {
- "n": 25701,
- "v": "14.53.0",
+ "n": 25801,
+ "v": "14.54.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -17,11 +17,11 @@
    "sha": "d013f854d9aac775b5ae3e227f5ec22da55f694fb920deb3367b1a056e3a7a74"
   },
   "telefon": {
-   "vc": 257,
-   "vn": "14.53.0",
-   "f": "telefon-257.ozk",
-   "boy": 1007297,
-   "sha": "0a076f06b2faa97b3b5e4c803840f66a60b885b83b1d877228ec78d6aad2dfbb"
+   "vc": 258,
+   "vn": "14.54.0",
+   "f": "telefon-258.ozk",
+   "boy": 1019646,
+   "sha": "62ff085d80a397a0d2fd84582e5d858491c9ce54c89cdc4ffd53acab1f74ee7b"
   },
   "onvo": {
    "vc": 251,
@@ -40,8 +40,7 @@
  },
  "min": 19,
  "not": [
-  "Telefon: Buraya al tuşu, öbür ekranı kapatıp filmi telefonda açar",
-  "Samsung ana menüsü: kanal yerine sana özel film ve diziler",
-  "Uyku: süre ya da bölüm bitince, artık seçiliyor"
+  "Telefonda Yolda ekranı: hız göstergesi, yol tarifi, müzik",
+  "Launcher ana ekranında kombi ve araba bilgisi"
  ]
 }

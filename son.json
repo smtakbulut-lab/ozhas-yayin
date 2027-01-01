@@ -11,15 +11,15 @@
   ]
  },
  "kod": {
-  "vc": 10,
-  "vn": "0.7",
-  "f": "kod-10.ozk",
-  "boy": 379272,
-  "sha": "0c7fcd4d4645a517b4927a4a03565274baeb035b2de0a5b4d84f02551415e301",
+  "vc": 11,
+  "vn": "0.8",
+  "f": "kod-11.ozk",
+  "boy": 405170,
+  "sha": "f69f5af53e17a9d997020d17ac4b45aaa841e40e95a9dca1959dc5607eef4acb",
   "not": [
-   "Bilgisayardan kullan: kendi sunucunla, her yerden, tarayıcıdan",
-   "Code'a gönder artık yapıştırmadan gider, cevabı kendiliğinden gelir",
-   "Gereksiz görüş ayrılığı soruları azaldı"
+   "Özhas'ta bir sorun olunca kayda kendisi bakar, çözümü söyler",
+   "Çözemezse kaydıyla birlikte Code'a gönderir",
+   "Her cevapta kolay kopyalama düğmesi"
   ]
  }
 }

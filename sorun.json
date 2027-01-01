@@ -1,0 +1,193 @@
+{
+ "n": 1,
+ "t": "2027-01-01",
+ "l": [
+  {
+   "id": "radyo-net",
+   "ekran": "teyp",
+   "soz": [
+    "radyo|sarki|muzik|ses|yayin|ozhas|oshas",
+    "yok|gelmiyor|gelmedi|vermiyor|cikmiyor|kesil|kesik|gitti|gidiyor|calmiyor|calamiyor|calmadi|acilmiyor|acmiyor|calisma|sus"
+   ],
+   "iz": "internet gelmiyor|radyo akmıyor|^(radyo|yayın) açıldı$|OYNATICI takıldı",
+   "en": 5,
+   "dk": 40,
+   "neden": "Teybe internet gelmiyor.",
+   "coz": "Radyo açılıyor ama ses akmıyor. Telefonun Wi-Fi'ını kapat: telefon evin Wi-Fi'ına bağlı kalınca teybe internet veremiyor. Sonra teypte radyoyu yeniden aç."
+  },
+  {
+   "id": "ses-bt",
+   "ekran": "teyp",
+   "soz": [
+    "ses|radyo|muzik|sarki",
+    "yok|gelmiyor|gelmedi|vermiyor|cikmiyor|kesil|kesik|gitti|gidiyor|calmiyor|calamiyor|calmadi|acilmiyor|acmiyor|calisma|sus"
+   ],
+   "iz": "hoparlör Bluetooth’ta, alınıyor|telefon susmuyor|hoparlör Bluetooth’a geçmedi|Android Auto’dan gelmiyor",
+   "en": 2,
+   "dk": 40,
+   "neden": "Ses başka kaynakta kalmış.",
+   "coz": "Teypte Müzik sayfasını aç, alttaki Telefon, Radyo, A. Auto düğmelerinden dinlemek istediğine bas. Ses oraya geçer."
+  },
+  {
+   "id": "ses-kilit",
+   "ekran": "teyp",
+   "soz": [
+    "ses|radyo|muzik|sarki",
+    "yok|gelmiyor|gelmedi|vermiyor|cikmiyor|kesil|kesik|gitti|gidiyor|calmiyor|calamiyor|calmadi|acilmiyor|acmiyor|calisma|sus|dondu|takil"
+   ],
+   "iz": "ses sistemi kilitlendi",
+   "en": 1,
+   "dk": 90,
+   "neden": "Teybin ses sistemi kilitlenmiş.",
+   "coz": "Teybi düğmesinden kapatıp yeniden aç. Açılınca ses geri gelir.",
+   "code": true,
+   "izli": true
+  },
+  {
+   "id": "aa-sunucu",
+   "ekran": "teyp|telefon",
+   "soz": [
+    "android auto|andro?id ?oto|a\\. ?auto",
+    "baglan|acilm|acm|calisma|gelm|kopu|koptu|olm|ulas"
+   ],
+   "iz": "Android Auto bağlanamadı|Android Auto: (Bağlı değil(?! · elle)|Bağlanamadı)|Normal yol olmadı",
+   "en": 1,
+   "dk": 120,
+   "neden": "Telefondaki ana birim sunucusu kapalı görünüyor.",
+   "coz": "Telefonda Özhas'ı aç, Ayarlar'da \"Android Auto'yu kendiliğinden başlat\" satırını aç; teypte Bağlan deyince telefon kendisi başlatır. Şimdilik elle: aynı sayfada \"Android Auto ayarları\", sağ üstteki üç nokta, \"Ana birim sunucusunu başlat\"."
+  },
+  {
+   "id": "aa-kopma",
+   "ekran": "teyp|telefon",
+   "soz": [
+    "android auto|andro?id ?oto",
+    "kopu|koptu|gidiyor|gitti|kesil|dondu"
+   ],
+   "iz": "durduruldu: üst üste kopuyor|Wi-Fi koptu",
+   "en": 2,
+   "dk": 120,
+   "neden": "Android Auto, Wi-Fi koptuğu için düşüyor.",
+   "coz": "Telefonun erişim noktası açık ve telefonun kendi Wi-Fi'ı kapalı olmalı. İkisine bak, sonra teypte yeniden bağlan."
+  },
+  {
+   "id": "obd-kontak",
+   "ekran": "teyp",
+   "soz": [
+    "obd|motor bilgi|arac bilgi|su derece|hararet",
+    "baglan|gelm|okum|yok|calisma|kopu|koptu"
+   ],
+   "iz": "motor beyni uyuyor|OBD koptu|OBD: ",
+   "en": 1,
+   "dk": 240,
+   "neden": "OBD cihazı motorla konuşamıyor.",
+   "coz": "Kontağı aç ve yarım dakika bekle. Kontak kapalıyken motor beyni uyur, bu arıza değildir. Kontak açıkken de gelmiyorsa OBD cihazını çıkarıp yeniden tak."
+  },
+  {
+   "id": "nox",
+   "ekran": "teyp",
+   "soz": [
+    "ariza|motor lambasi|p2211|p1070|nox"
+   ],
+   "iz": "NOx kaydı",
+   "en": 1,
+   "dk": 1440,
+   "neden": "Bilinen NOx sensörü kaydı.",
+   "coz": "Özhas bu kaydı açılışta kendisi siler. Yanında başka bir arıza varsa dokunmaz; o zaman Araç sayfasındaki arıza satırına bak.",
+   "izli": true
+  },
+  {
+   "id": "harita-yer",
+   "ekran": "teyp",
+   "soz": [
+    "harita",
+    "inm|indir|acilm|gelm|yok|takil|dondu"
+   ],
+   "iz": "yer yok",
+   "en": 1,
+   "dk": 1440,
+   "neden": "Teypte harita için yer kalmamış.",
+   "coz": "Ayarlar'daki \"Haritayı teybe indir\" bölümünden Bütün Türkiye yerine yalnız gerekli illeri seç.",
+   "izli": true
+  },
+  {
+   "id": "harita-net",
+   "ekran": "teyp",
+   "soz": [
+    "harita",
+    "inm|indir|gelm|takil|dondu|acilm"
+   ],
+   "iz": "^harita: |Harita iniyor|Wi-Fi koptu",
+   "en": 1,
+   "dk": 1440,
+   "neden": "Harita inmesi internetle ilerler ve yarım kalabilir.",
+   "coz": "Telefonun interneti teybe gelsin yeter. Araç kapanırsa sonra kaldığı yerden sürer, baştan başlamaz."
+  },
+  {
+   "id": "hesap-dolu",
+   "ekran": "tv|teyp|telefon",
+   "soz": [
+    "film|dizi|kanal|yayin|tv|televizyon|samsung|onvo|vankyo|projeksiyon|ozhas|oshas",
+    "acilm|acm|calisma|oynat|donuyor|dondu|takil|kopu|koptu|gelm|yok|bulamadi"
+   ],
+   "iz": "hesap dolu|hâlâ dolu|boşalması bekleniyor|bağlantı 1/1",
+   "en": 1,
+   "dk": 90,
+   "neden": "Hesap o sırada başka ekranda açıktı.",
+   "coz": "Hesap aynı anda tek ekrana izin veriyor. Öbür ekrandaki yayını kapat, yarım dakika bekle, yeniden aç. Ekran kapalı görünse de sunucu bir süre açık sayabilir."
+  },
+  {
+   "id": "4k",
+   "ekran": "tv|teyp|telefon",
+   "soz": [
+    "film|4 ?k|goruntu|dizi",
+    "goruntu|siyah|kara|karanlik|ses var"
+   ],
+   "iz": "ses var, görüntü yok",
+   "en": 1,
+   "dk": 180,
+   "neden": "Bu ekran 4K görüntüyü çözemiyor.",
+   "coz": "Aynı filmin Full HD sürümünü aç. Özhas bu ekranı öğrendi, bundan sonra varsa Full HD sürümü kendisi önerir.",
+   "izli": true
+  },
+  {
+   "id": "yayin-cevap",
+   "ekran": "tv|teyp|telefon",
+   "soz": [
+    "film|dizi|kanal|yayin|tv|televizyon|samsung|onvo|vankyo|projeksiyon|ozhas|oshas",
+    "acilm|acm|calisma|oynat|donuyor|dondu|takil|kopu|koptu|gelm|yok|bulamadi"
+   ],
+   "iz": "cevap yok|cevap vermedi|zaman aşımı|Açılamadı|açılamadı",
+   "en": 2,
+   "dk": 90,
+   "neden": "Yayın sunucusu cevap vermemiş.",
+   "coz": "Başka bir kanal ya da film dene. Hepsi açılmıyorsa Özhas › Ayarlar › Bağlantı testi'ne bas: internet iyi, yayın sunucusu kötüyse sorun sağlayıcıdadır ve beklemek gerekir. Öbür ekranlarda açık yayın varsa onu kapat."
+  },
+  {
+   "id": "wifi",
+   "ekran": "teyp",
+   "soz": [
+    "internet|wi-?fi|bagla|baglan",
+    "kopu|koptu|yok|gelm|gitti|olm|baglanm"
+   ],
+   "iz": "Wi-Fi koptu|Ağ bulunamadı",
+   "en": 1,
+   "dk": 120,
+   "neden": "Teyp telefonun internetini bulamamış.",
+   "coz": "Telefonun erişim noktası açık mı bak ve telefonun Wi-Fi'ını kapat. Teyp kendisi yeniden bağlanır."
+  },
+  {
+   "id": "donma",
+   "ekran": "teyp|tv",
+   "soz": [
+    "dondu|donuyor|donma|takil|kapandi|kapaniyor"
+   ],
+   "iz": "^donma \\| (?!.*OYNATICI)|Beklenmedik kapanma",
+   "en": 1,
+   "dk": 240,
+   "neden": "Özhas o sırada takılmış, kayda geçmiş.",
+   "coz": "Şimdilik kapatıp yeniden açman yeter.",
+   "code": true,
+   "izli": true
+  }
+ ]
+}

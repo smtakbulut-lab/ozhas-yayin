@@ -11,14 +11,13 @@
   ]
  },
  "kod": {
-  "vc": 22,
-  "vn": "1.4",
-  "f": "kod-22.ozk",
-  "boy": 7818403,
-  "sha": "96c87108092d8ac8fd21cc3ab96da0efa34ca0a9b1276b766d6e4e66f3455778",
+  "vc": 23,
+  "vn": "1.5",
+  "f": "kod-23.ozk",
+  "boy": 7818681,
+  "sha": "ecbf709ba9fa58e67e98a8e27a289ca5cc9171a71b2dab19ce87acc409d41f19",
   "not": [
-   "Yapay zekâ uygulama projelerinin hafızasını tanır: soruyla ilgili en çok beş kayıt gider",
-   "Hangi kayıtları gördüğü cevabın altında yazar, ayarlardan kapatılır"
+   "Yeni uygulama isteğinde ustaya eski uygulama gönderilmez"
   ]
  }
 }

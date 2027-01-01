@@ -11,15 +11,14 @@
   ]
  },
  "kod": {
-  "vc": 4,
-  "vn": "0.4",
-  "f": "kod-4.ozk",
-  "boy": 305362,
-  "sha": "39326896f46d5fd524fc654b6bfe7467f0550771147e763b1ad84c6acc7daa5e",
+  "vc": 5,
+  "vn": "0.5",
+  "f": "kod-5.ozk",
+  "boy": 312886,
+  "sha": "08842b98d81692dae00fb7ec7cdc7c863066cc8cf6e73ee86b473304a4c80539",
   "not": [
-   "Resim ekleyip anlatabilirsin",
-   "Soruyu konuyu en iyi bilene götürür; önemli soruda hepsine sorar, görüşler ayrılırsa sana seçtirir",
-   "Gemini bağlantısı sağlamlaştı"
+   "Yapay zekâlar tek sayfada: kim neyde iyi, bugün kaç soru",
+   "Uygulama isteklerinde bağlı zekâlardan ortak taslak, Code'a gönder düğmesi"
   ]
  }
 }

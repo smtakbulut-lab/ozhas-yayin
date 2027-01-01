@@ -11,17 +11,15 @@
   ]
  },
  "kod": {
-  "vc": 30,
-  "vn": "2.2",
-  "f": "kod-30.ozk",
-  "boy": 11200115,
-  "sha": "c3995047f941a9a7250da5bc507b56f6035987c2dbaf3fad43901c44c554b164",
+  "vc": 31,
+  "vn": "2.3",
+  "f": "kod-31.ozk",
+  "boy": 11240301,
+  "sha": "62e8e0c635b67979d332023885b336ec5d6de1b1faacc9b5bd9f9c4e9e588652",
   "not": [
-   "Excel, PDF ve Word dosyası açar, düzenler, yeni kopya verir",
-   "Cevabını Word, PDF ya da Excel dosyası yapar",
-   "Cevapları sesli okur",
-   "Şifreli yedek alır, geri yükler",
-   "Yazdığı uygulamayı ikinci bir yapay zekâya denetletir"
+   "\"Yarın 15'te annemi aramayı hatırlat\" yaz, saatinde bildirim gelir",
+   "\"Her sabah 8'de haberleri özetle\" gibi zamanlı işler kurulur, KOD sen sormadan hazırlar",
+   "Ayarlar tek sayfada, konusuna göre toplu"
   ]
  }
 }

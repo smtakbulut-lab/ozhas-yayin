@@ -1,6 +1,6 @@
 {
- "n": 25802,
- "v": "14.55.0",
+ "n": 25901,
+ "v": "14.56.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -17,11 +17,11 @@
    "sha": "d013f854d9aac775b5ae3e227f5ec22da55f694fb920deb3367b1a056e3a7a74"
   },
   "telefon": {
-   "vc": 258,
-   "vn": "14.54.0",
-   "f": "telefon-258.ozk",
+   "vc": 259,
+   "vn": "14.56.0",
+   "f": "telefon-259.ozk",
    "boy": 1019646,
-   "sha": "62ff085d80a397a0d2fd84582e5d858491c9ce54c89cdc4ffd53acab1f74ee7b"
+   "sha": "d3f560bede4ee588c0347cd91756029e3b9b2f18f086f9eacebe5bd1c6f29cab"
   },
   "onvo": {
    "vc": 251,
@@ -40,7 +40,8 @@
  },
  "min": 19,
  "not": [
-  "Teyp · Müzik: Telefon, Radyo ve Android Auto yan yana; sesin nereden geleceğini tek dokunuşla seç",
-  "Teyp: internet gelmiyorsa radyo çalıyor görünmez, nedenini söyler"
+  "Android Auto bağlanmazsa nedeni teypte yazar",
+  "Telefon Android Auto'yu daha sağlam başlatır",
+  "KOD uygulaması için tek dokunuşla kayıt izni"
  ]
 }

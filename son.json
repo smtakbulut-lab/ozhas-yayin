@@ -1,13 +1,13 @@
 {
  "launcher": {
-  "vc": 214,
-  "vn": "2.7",
-  "f": "launcher-214.ozk",
-  "boy": 8457373,
-  "sha": "6cbd48c807ec6ef4a76151c9fe492c5816683dbbab80eaa463f1b099a4f22504",
+  "vc": 215,
+  "vn": "2.8",
+  "f": "launcher-215.ozk",
+  "boy": 8457682,
+  "sha": "b90b16bb3ff2f8638fbdfb5020db6af88887ce81ffea8ecbc20b0626b285785e",
   "not": [
-   "Temalar sayfası: havaya göre değişen arka plan ve Özhas temaları",
-   "Seçtiğin temada da dışarıda yağmur ya da kar varsa görünür"
+   "Havaya göre temasında açık havada on dakikada bir yeni manzara",
+   "Akşam Gün batımı, gece Kutup ışığı ve Golf da sıraya girer"
   ]
  },
  "kod": {

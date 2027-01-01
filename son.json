@@ -11,15 +11,15 @@
   ]
  },
  "kod": {
-  "vc": 25,
-  "vn": "1.7",
-  "f": "kod-25.ozk",
-  "boy": 7832722,
-  "sha": "173f443ad07d262aa0f972185263bf8c3dc4a6a11bc92d015d2aa0a646f800b4",
+  "vc": 26,
+  "vn": "1.8",
+  "f": "kod-26.ozk",
+  "boy": 7873303,
+  "sha": "199343af580c5f9c119899bbd94f10ca7933f269760513e6b02d2fe3f6d74822",
   "not": [
-   "Ekran görüntüsü çekince eklemek ister misin diye sorar",
-   "İki kez görünen kayıtlar temizlenir",
-   "Neyi yapabildiğini doğru söyler"
+   "İnternette arar, baktığı yerleri gösterir",
+   "Bağlı yapay zekâları sınava sokar, işi iyi bilene verir",
+   "Yazılım bilgisi eklendi; APK işini ustaya kendisi götürür"
   ]
  }
 }

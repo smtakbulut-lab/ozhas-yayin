@@ -1,13 +1,13 @@
 {
  "launcher": {
-  "vc": 207,
-  "vn": "2.3",
-  "f": "launcher-207.ozk",
-  "boy": 8190499,
-  "sha": "b82605f12110b4afbbdb514c29a73bd6e8d9742fb9ddce5d1e93e420c7f0ac21",
+  "vc": 209,
+  "vn": "2.4",
+  "f": "launcher-209.ozk",
+  "boy": 8229502,
+  "sha": "2c314de988b6fddd0659a70a2995402513da4ce3d6343e048aebd526944be401",
   "not": [
-   "Donma düzeltmeleri",
-   "Canlı simge renkleri"
+   "Arama kutusunda A$ düğmesi: KOD tek dokunuşla açılır",
+   "Ana ekranda kombi ve araba kartı, yolda hız göstergesi"
   ]
  },
  "kod": {

@@ -1,13 +1,12 @@
 {
  "launcher": {
-  "vc": 211,
-  "vn": "2.5",
-  "f": "launcher-211.ozk",
-  "boy": 8234099,
-  "sha": "4825c31ae709d26df8248fa91f1ae35f91e3b3a15e887864349fa78dceb95148",
+  "vc": 213,
+  "vn": "2.6",
+  "f": "launcher-213.ozk",
+  "boy": 8234734,
+  "sha": "1f5915ec9804f89fb035b9028e597f8e1fed009e7edb7901bfe2d63d0eed4a78",
   "not": [
-   "Hızlandır: tek dokunuşla geçici dosyaları ve kurulmuş APK'ları temizler",
-   "Uygulamalar daha çabuk gelir, işi biten uygulama ekran kapanınca kapatılır"
+   "Yeni adı ÖzhasOS"
   ]
  },
  "kod": {

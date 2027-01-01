@@ -11,15 +11,14 @@
   ]
  },
  "kod": {
-  "vc": 11,
-  "vn": "0.8",
-  "f": "kod-11.ozk",
-  "boy": 405170,
-  "sha": "f69f5af53e17a9d997020d17ac4b45aaa841e40e95a9dca1959dc5607eef4acb",
+  "vc": 12,
+  "vn": "0.9",
+  "f": "kod-12.ozk",
+  "boy": 419256,
+  "sha": "fc7a29666f6dd268ba4295c84c0faa37da8168fadc5344d1cf8a62f79924b5d8",
   "not": [
-   "Özhas'ta bir sorun olunca kayda kendisi bakar, çözümü söyler",
-   "Çözemezse kaydıyla birlikte Code'a gönderir",
-   "Her cevapta kolay kopyalama düğmesi"
+   "Code ile eski konuşmaların ve kaldığımız yer artık KOD'da: \"Nerede kaldık\" diye sor",
+   "Code'un sorularını KOD içinden cevapla, hepsi tek pakette gider"
   ]
  }
 }

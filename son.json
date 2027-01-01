@@ -1,6 +1,6 @@
 {
- "n": 25801,
- "v": "14.54.0",
+ "n": 25802,
+ "v": "14.55.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -40,7 +40,7 @@
  },
  "min": 19,
  "not": [
-  "Telefonda Yolda ekranı: hız göstergesi, yol tarifi, müzik",
-  "Launcher ana ekranında kombi ve araba bilgisi"
+  "Teyp · Müzik: Telefon, Radyo ve Android Auto yan yana; sesin nereden geleceğini tek dokunuşla seç",
+  "Teyp: internet gelmiyorsa radyo çalıyor görünmez, nedenini söyler"
  ]
 }

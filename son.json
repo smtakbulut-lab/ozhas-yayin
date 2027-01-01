@@ -11,13 +11,14 @@
   ]
  },
  "kod": {
-  "vc": 23,
-  "vn": "1.5",
-  "f": "kod-23.ozk",
-  "boy": 7818681,
-  "sha": "ecbf709ba9fa58e67e98a8e27a289ca5cc9171a71b2dab19ce87acc409d41f19",
+  "vc": 24,
+  "vn": "1.6",
+  "f": "kod-24.ozk",
+  "boy": 7827463,
+  "sha": "b717796fe3c8a73ed146a9de33c99ad7b35da69da97cb7cee258b4b9076f2da3",
   "not": [
-   "Yeni uygulama isteğinde ustaya eski uygulama gönderilmez"
+   "Eski hafızamı geri getir: önceki konuşmalar ve yapay zekâ anahtarları tek dokunuşla",
+   "Yeniden kurulumda her şey kendiliğinden gelir"
   ]
  }
 }

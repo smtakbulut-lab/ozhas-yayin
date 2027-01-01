@@ -11,15 +11,14 @@
   ]
  },
  "kod": {
-  "vc": 17,
-  "vn": "0.99",
-  "f": "kod-17.ozk",
-  "boy": 1635951,
-  "sha": "9af1b58ab5f1b2af25bab6d104fec62cc0e22049bc4a88ee4b730e021375aa7f",
+  "vc": 18,
+  "vn": "1.0",
+  "f": "kod-18.ozk",
+  "boy": 1906999,
+  "sha": "00ebffa773cc5608645c639200c522a93c3f10aeb4607cb644d6df18b96775b1",
   "not": [
-   "Atölye: küçük uygulamaları KOD yazar, dener, hatasını düzeltir",
-   "İşler sayfası: onayını bekleyen, süren, tamamlanan",
-   "Başla deyince iş Code'a gider; uydurma menü adlarında uyarır"
+   "Claude ustası: zor uygulamaları ve gerçek APK'yı senin üyeliğinle yapar",
+   "Grafik, üç boyut, animasyon ve oyun kitaplıkları içinde"
   ]
  }
 }

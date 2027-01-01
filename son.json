@@ -1,6 +1,6 @@
 {
- "n": 25901,
- "v": "14.56.0",
+ "n": 25902,
+ "v": "14.56.1",
  "apk": {
   "genel": {
    "vc": 249,
@@ -40,8 +40,6 @@
  },
  "min": 19,
  "not": [
-  "Android Auto bağlanmazsa nedeni teypte yazar",
-  "Telefon Android Auto'yu daha sağlam başlatır",
-  "KOD uygulaması için tek dokunuşla kayıt izni"
+  "Android Auto: telefondaki sunucu takılıysa kendisi yeniden başlatır"
  ]
 }

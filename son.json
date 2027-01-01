@@ -1,6 +1,6 @@
 {
- "n": 26001,
- "v": "14.57.0",
+ "n": 26002,
+ "v": "14.58.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -40,10 +40,9 @@
  },
  "min": 19,
  "not": [
-  "Yol tarifi: ara sokak yerine az dönüşlü ana yolu seçer",
-  "Telefondaki Yolda ekranı devri, hızı, suyu, menzili ve yol tarifini teypten okur",
-  "Ekonomi ve Performans sürüşe göre kendisi değişir",
-  "Android Auto: telefon kilitliyken de bağlanabilmesi için sunucu açık kalır",
-  "Yol başlayınca teybin donmasına karşı önlem"
+  "Yayın üst üste takılırsa kendiliğinden bir alt kaliteye geçer, internet düzelince yine en iyisini dener",
+  "Alt sürümü olmayan filmde kısa süre durup önden yükler",
+  "Ayarlarda Oynatma kalitesi satırı",
+  "Silinen arıza geri gelirse doğru yazılır"
  ]
 }

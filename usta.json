@@ -1,0 +1,9 @@
+{"t":"2027-01-01","sira":{
+"KOD":["Claude","DeepSeek","ChatGPT","OpenRouter","Gemini","Groq"],
+"TABLO":["Claude","ChatGPT","OpenRouter","Gemini","Groq","DeepSeek"],
+"GUNCEL":["Gemini","Perplexity","Groq","Grok","ChatGPT"],
+"HESAP":["DeepSeek","ChatGPT","Groq","Gemini","OpenRouter","Claude"],
+"KIYAS":["Claude","ChatGPT","Gemini","DeepSeek","OpenRouter","Groq"],
+"TEKNIK":["ChatGPT","Claude","Gemini","Groq","OpenRouter","DeepSeek"],
+"YAZI":["ChatGPT","Claude","Gemini","OpenRouter","Groq"],
+"GENEL":["ChatGPT","Gemini","Claude","Groq","OpenRouter","DeepSeek"]}}

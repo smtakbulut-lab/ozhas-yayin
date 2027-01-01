@@ -11,14 +11,15 @@
   ]
  },
  "kod": {
-  "vc": 3,
-  "vn": "0.3",
-  "f": "kod-3.ozk",
-  "boy": 284306,
-  "sha": "a028599cdbdbedb34968358c7ffb3b67c2b603b0940ee859fd240a3e4fa8bee6",
+  "vc": 4,
+  "vn": "0.4",
+  "f": "kod-4.ozk",
+  "boy": 305362,
+  "sha": "39326896f46d5fd524fc654b6bfe7467f0550771147e763b1ad84c6acc7daa5e",
   "not": [
-   "Gemini bağlanma hatası düzeldi",
-   "Selam ve nasılsın gibi sözlere de cevap veriyor"
+   "Resim ekleyip anlatabilirsin",
+   "Soruyu konuyu en iyi bilene götürür; önemli soruda hepsine sorar, görüşler ayrılırsa sana seçtirir",
+   "Gemini bağlantısı sağlamlaştı"
   ]
  }
 }

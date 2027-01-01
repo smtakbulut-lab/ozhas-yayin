@@ -1,6 +1,6 @@
 {
- "n": 25902,
- "v": "14.56.1",
+ "n": 26001,
+ "v": "14.57.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -17,11 +17,11 @@
    "sha": "d013f854d9aac775b5ae3e227f5ec22da55f694fb920deb3367b1a056e3a7a74"
   },
   "telefon": {
-   "vc": 259,
-   "vn": "14.56.0",
-   "f": "telefon-259.ozk",
-   "boy": 1019646,
-   "sha": "d3f560bede4ee588c0347cd91756029e3b9b2f18f086f9eacebe5bd1c6f29cab"
+   "vc": 260,
+   "vn": "14.57.0",
+   "f": "telefon-260.ozk",
+   "boy": 1023742,
+   "sha": "bddd26a3c96d5a30ece2290bdb55ef385d6fc7977976a890a1fa9707da9ae97e"
   },
   "onvo": {
    "vc": 251,
@@ -40,6 +40,10 @@
  },
  "min": 19,
  "not": [
-  "Android Auto: telefondaki sunucu takılıysa kendisi yeniden başlatır"
+  "Yol tarifi: ara sokak yerine az dönüşlü ana yolu seçer",
+  "Telefondaki Yolda ekranı devri, hızı, suyu, menzili ve yol tarifini teypten okur",
+  "Ekonomi ve Performans sürüşe göre kendisi değişir",
+  "Android Auto: telefon kilitliyken de bağlanabilmesi için sunucu açık kalır",
+  "Yol başlayınca teybin donmasına karşı önlem"
  ]
 }

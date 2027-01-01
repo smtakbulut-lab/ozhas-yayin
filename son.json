@@ -11,14 +11,14 @@
   ]
  },
  "kod": {
-  "vc": 8,
-  "vn": "0.6.2",
-  "f": "kod-8.ozk",
-  "boy": 334681,
-  "sha": "bede108b1442b731971f63023941c59bf473c551c0dff007d8d07fa933aab815",
+  "vc": 9,
+  "vn": "0.6.3",
+  "f": "kod-9.ozk",
+  "boy": 337726,
+  "sha": "92dee9d2dcaac4dcb6956cad4986e29f2963c2d461a1312f31cbd7da5d22d947",
   "not": [
-   "Güzelleştir yazınca sohbetteki son resmi düzenler",
-   "Resim yoksa ister, yapay zekâya göndermez"
+   "Resmin altında Gemini, ChatGPT ve Google Fotoğraflar",
+   "Arka plan silme ve resmi değiştirme isteğini onlara hazır götürür"
   ]
  }
 }

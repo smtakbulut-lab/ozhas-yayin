@@ -1,6 +1,6 @@
 {
- "n": 26301,
- "v": "14.61.0",
+ "n": 26501,
+ "v": "14.62.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -10,18 +10,18 @@
    "sha": "cffbdeead8ff4cc9aa32ecbecd3cc1bd0f34d3b9e97ba68ccf2676fa7c63899f"
   },
   "teyp": {
-   "vc": 262,
-   "vn": "14.60.0",
-   "f": "teyp-262.ozk",
-   "boy": 19029718,
-   "sha": "8fe9a1831901b38f7cdd8fe23c943a2ae311ad13db15ba0b41c6d67fa1b9312f"
+   "vc": 265,
+   "vn": "14.62.0",
+   "f": "teyp-265.ozk",
+   "boy": 19033814,
+   "sha": "0fde5ee0d073080fa88c2b061c29454c7a3ca4ac405e22f53ce28ae1f98e1529"
   },
   "telefon": {
-   "vc": 263,
-   "vn": "14.61.0",
-   "f": "telefon-263.ozk",
-   "boy": 1052477,
-   "sha": "ed03140768cc3a2dd8fcd2fe6d77a826db7ede225246569801ad065edaf691e6"
+   "vc": 264,
+   "vn": "14.62.0",
+   "f": "telefon-264.ozk",
+   "boy": 1056573,
+   "sha": "d0eb6b1cab4e7079a23ab8bdaea5921c176d315c24f56033b54d3b44d4303b96"
   },
   "onvo": {
    "vc": 251,
@@ -40,7 +40,8 @@
  },
  "min": 19,
  "not": [
-  "Telefonda Android Auto’yu kendiliğinden başlatma artık düz Açık/Kapalı",
-  "Kapalıyken öbür Android Auto satırları görünmez"
+  "Teyp: telefonun müziği Wi-Fi'dan, Bluetooth yedekte; hangisi sağlamsa o çalar",
+  "Teyp: Wi-Fi'dan gelen müzikte şarkı adı ve kapağı, daha çabuk şarkı değiştirme",
+  "Teyp: geri viteste müzik kesilmez, sürücü koltuğu ayarı düzeltildi"
  ]
 }

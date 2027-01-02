@@ -10,14 +10,14 @@
   ]
  },
  "kod": {
-  "vc": 40,
-  "vn": "2.9.2",
-  "f": "kod-40.ozk",
-  "boy": 11820638,
-  "sha": "4108d8b69cdfde259cbccf00257e166e75b5c808681586434e909c63d7acfefb",
+  "vc": 41,
+  "vn": "2.9.3",
+  "f": "kod-41.ozk",
+  "boy": 11820844,
+  "sha": "7c35516ee062aa651f34380e2e16620bb3428e1ae695fbcbca7debe29597e740",
   "not": [
-   "Yapmadığı filme hazır demez; yapamadığını açıkça söyler",
-   "İş Excel'i uyarısız açılır ve telefonda düzenlenir"
+   "İş verisi uyarısı kalktı: Code'a gönder deyince doğrudan gider",
+   "Yalnız şifre, kart numarası ve reçete satırı kendiliğinden gizlenir"
   ]
  }
 }

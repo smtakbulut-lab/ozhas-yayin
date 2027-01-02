@@ -1,6 +1,6 @@
 {
- "n": 26002,
- "v": "14.58.0",
+ "n": 26101,
+ "v": "14.59.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -17,11 +17,11 @@
    "sha": "d013f854d9aac775b5ae3e227f5ec22da55f694fb920deb3367b1a056e3a7a74"
   },
   "telefon": {
-   "vc": 260,
-   "vn": "14.57.0",
-   "f": "telefon-260.ozk",
-   "boy": 1023742,
-   "sha": "bddd26a3c96d5a30ece2290bdb55ef385d6fc7977976a890a1fa9707da9ae97e"
+   "vc": 261,
+   "vn": "14.59.0",
+   "f": "telefon-261.ozk",
+   "boy": 1040126,
+   "sha": "ec5798542e9eb42680716a27bfb58852c76cf4ecffc771aab0cafe893d7176f9"
   },
   "onvo": {
    "vc": 251,
@@ -40,9 +40,9 @@
  },
  "min": 19,
  "not": [
-  "Yayın üst üste takılırsa kendiliğinden bir alt kaliteye geçer, internet düzelince yine en iyisini dener",
-  "Alt sürümü olmayan filmde kısa süre durup önden yükler",
-  "Ayarlarda Oynatma kalitesi satırı",
-  "Silinen arıza geri gelirse doğru yazılır"
+  "Teyp iki yüzlü: Android Auto yalnız bağlıyken görünür, açma kapama teypte",
+  "Telefondaki müzik teybe Wi-Fi'dan gelebilir, Bluetooth aramalara kalır",
+  "Teypten ileri ya da çal denince kapalı müzik uygulaması uyanır",
+  "Arabada telefonun sesi kendiliğinden sona alınır"
  ]
 }

@@ -14,14 +14,16 @@
   ]
  },
  "kod": {
-  "vc": 33,
-  "vn": "2.5",
-  "f": "kod-33.ozk",
-  "boy": 11406006,
-  "sha": "c1ed1d58c8cca60290ae976d4091676533f27ab01e590bdadc8fb5fc02ed909d",
+  "vc": 34,
+  "vn": "2.6",
+  "f": "kod-34.ozk",
+  "boy": 11609744,
+  "sha": "bcff3d26c2bd00c86bd7dd843d2fb03a13ab656194e24f32b98943dc754fa66a",
   "not": [
-   "Kodu artık sen taşımıyorsun: KOD yazdığı kodu kendi çalıştırır, sonucun resmini ve Aç düğmesini cevaba koyar",
-   "Ana ekran aracı: yaz, söyle, fotoğraf çek; hazır cevap ve sıradaki hatırlatma orada"
+   "Yazdığı oyunu ya da uygulamayı APK ve ZIP dosyası olarak verir; sonra istediğin değişikliği üstüne günceller",
+   "Uygulamaların için müzikli, animasyonlu tanıtım filmi yapar ve galeriye kaydeder",
+   "\"Bu konuyu Code'a sor\" yazınca doğrudan Code'un kutusuna gider",
+   "Sohbette en alta inen ok; hata kaydı Code'a kendiliğinden ulaşır"
   ]
  }
 }

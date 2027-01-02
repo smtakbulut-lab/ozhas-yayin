@@ -10,16 +10,14 @@
   ]
  },
  "kod": {
-  "vc": 38,
-  "vn": "2.9",
-  "f": "kod-38.ozk",
-  "boy": 11817128,
-  "sha": "b770e635e42f7e4a3b5aee3f915884de1dd3cc1c50970c1c205fbd35f9f1a77b",
+  "vc": 39,
+  "vn": "2.9.1",
+  "f": "kod-39.ozk",
+  "boy": 11819561,
+  "sha": "56146fdb7e3946176c7eff041648c38fd9d8a7da418a1bf59dba461487835be8",
   "not": [
-   "Sohbetler sayfası: her konu ayrı sohbet, hafıza ortak, en üstte Code odası",
-   "Çalışırken ne yaptığını gösterir; cevap sürerken yazdığın sıraya girer",
-   "Cevabın altı sade, kalanı üç noktada",
-   "Yanlış iş verisi uyarısı düzeltildi"
+   "İş Excel'i uyarısız açılır, istediğin gibi düzenlenir; içindeki değerler telefondan çıkmaz",
+   "Müşteri, stok gibi sözler artık yazmanı durdurmaz; yalnız şifre, kart ve reçete durur"
   ]
  }
 }

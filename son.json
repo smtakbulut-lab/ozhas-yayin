@@ -10,17 +10,16 @@
   ]
  },
  "kod": {
-  "vc": 37,
-  "vn": "2.8",
-  "f": "kod-37.ozk",
-  "boy": 11801003,
-  "sha": "76d8ee3d5e76197d97d83ad3f99b3977174ebac2f0972d5b870a64b62b0ef950",
+  "vc": 38,
+  "vn": "2.9",
+  "f": "kod-38.ozk",
+  "boy": 11817128,
+  "sha": "b770e635e42f7e4a3b5aee3f915884de1dd3cc1c50970c1c205fbd35f9f1a77b",
   "not": [
-   "Code odası: yaz, ekran görüntüsü at; çözebildiğini çözer, kalanı Code'a tek pakette gönderir",
-   "Metni düzelt deyince yalnız düzeltilmiş metni verir; uygulama yazmaz",
-   "Diğer yapay zekâlara kısa yazar, kota daha yavaş biter",
-   "Çaba düğmesi: Otomatik, Hafif, Orta, Yüksek",
-   "Hazır bilgi paketiyle başlar"
+   "Sohbetler sayfası: her konu ayrı sohbet, hafıza ortak, en üstte Code odası",
+   "Çalışırken ne yaptığını gösterir; cevap sürerken yazdığın sıraya girer",
+   "Cevabın altı sade, kalanı üç noktada",
+   "Yanlış iş verisi uyarısı düzeltildi"
   ]
  }
 }

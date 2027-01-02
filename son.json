@@ -1,6 +1,6 @@
 {
- "n": 26201,
- "v": "14.60.0",
+ "n": 26301,
+ "v": "14.61.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -17,11 +17,11 @@
    "sha": "8fe9a1831901b38f7cdd8fe23c943a2ae311ad13db15ba0b41c6d67fa1b9312f"
   },
   "telefon": {
-   "vc": 261,
-   "vn": "14.59.0",
-   "f": "telefon-261.ozk",
-   "boy": 1040126,
-   "sha": "ec5798542e9eb42680716a27bfb58852c76cf4ecffc771aab0cafe893d7176f9"
+   "vc": 263,
+   "vn": "14.61.0",
+   "f": "telefon-263.ozk",
+   "boy": 1052477,
+   "sha": "ed03140768cc3a2dd8fcd2fe6d77a826db7ede225246569801ad065edaf691e6"
   },
   "onvo": {
    "vc": 251,
@@ -40,9 +40,7 @@
  },
  "min": 19,
  "not": [
-  "Özhas Ses: Müziğe göre ayarla. Türü kendisi tanır, bas, tiz ve sözü ayarlar",
-  "Konser, 8D, Derin bas, Net söz, Gece; sürücü koltuğu ve hıza göre ses",
-  "Yoldan sapınca yeni yol birkaç saniyede çizilir",
-  "Eve ya da işe giderken yolu kendisi çizer"
+  "Telefonda Android Auto’yu kendiliğinden başlatma artık düz Açık/Kapalı",
+  "Kapalıyken öbür Android Auto satırları görünmez"
  ]
 }

@@ -10,14 +10,14 @@
   ]
  },
  "kod": {
-  "vc": 39,
-  "vn": "2.9.1",
-  "f": "kod-39.ozk",
-  "boy": 11819561,
-  "sha": "56146fdb7e3946176c7eff041648c38fd9d8a7da418a1bf59dba461487835be8",
+  "vc": 40,
+  "vn": "2.9.2",
+  "f": "kod-40.ozk",
+  "boy": 11820638,
+  "sha": "4108d8b69cdfde259cbccf00257e166e75b5c808681586434e909c63d7acfefb",
   "not": [
-   "İş Excel'i uyarısız açılır, istediğin gibi düzenlenir; içindeki değerler telefondan çıkmaz",
-   "Müşteri, stok gibi sözler artık yazmanı durdurmaz; yalnız şifre, kart ve reçete durur"
+   "Yapmadığı filme hazır demez; yapamadığını açıkça söyler",
+   "İş Excel'i uyarısız açılır ve telefonda düzenlenir"
   ]
  }
 }

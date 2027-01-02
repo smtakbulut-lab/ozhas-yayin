@@ -10,17 +10,15 @@
   ]
  },
  "kod": {
-  "vc": 35,
-  "vn": "2.7",
-  "f": "kod-35.ozk",
-  "boy": 11744157,
-  "sha": "0b107a7f4011b5da81dfe7779f291556fad0b43f5a647e540144a76652043ec0",
+  "vc": 36,
+  "vn": "2.7.1",
+  "f": "kod-36.ozk",
+  "boy": 11746958,
+  "sha": "726dde65d5e52ae12ac6eb5b32fd2cb6eb524169932bda5ffccf469ffbe969ac",
   "not": [
-   "Yeni adı ÖzhasKod; yazı kutusu yenilendi: resim kutunun içinde, artı menüsü, Düşün ve Ara düğmeleri",
-   "Üstteki halka: bağlı yapay zekâların bugünkü ücretsiz hakkından ne kadar kullanıldığını gösterir",
-   "DeepSeek, Mistral, GPT, Qwen gibi açık modeller NVIDIA, Groq ve OpenRouter üzerinden ücretsiz uzman olur",
-   "Hafıza büyüyünce ekranın iki saniye donması giderildi",
-   "Yanlış anahtar yapıştırılırsa nedenini söyler"
+   "Oyun yapalım deyince önce nasıl bir oyun istediğini sorar",
+   "Neler yapabildiğini kendisi anlatır",
+   "Cevap önceki konuyla ilgiliyse bunu söyler"
   ]
  }
 }

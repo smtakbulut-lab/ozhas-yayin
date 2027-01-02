@@ -1,6 +1,6 @@
 {
- "n": 26901,
- "v": "14.64.0",
+ "n": 26902,
+ "v": "14.64.1",
  "apk": {
   "genel": {
    "vc": 249,
@@ -50,8 +50,7 @@
  },
  "min": 19,
  "not": [
-  "Teyp: Ayarlar sadeleşti, az kullanılanlar Gelişmiş bölümüne toplandı",
-  "Telefon: Ev sayfası ve araba düğmeleri yalnız bağlıysa ya da ayardan açılınca görünür",
-  "Güncelleme penceresinde neyin değiştiği ve hangi cihazı ilgilendirdiği yazar"
+  "TV: Açılmayan film ve dizide daha uzun bekler, 1, 2 ve 3 dakika sonra kendisi yeniden dener",
+  "TV: Hesap boşken 'bütün ekranları kapat' demez"
  ]
 }

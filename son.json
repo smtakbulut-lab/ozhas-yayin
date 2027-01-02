@@ -11,15 +11,17 @@
   ]
  },
  "kod": {
-  "vc": 31,
-  "vn": "2.3",
-  "f": "kod-31.ozk",
-  "boy": 11240301,
-  "sha": "62e8e0c635b67979d332023885b336ec5d6de1b1faacc9b5bd9f9c4e9e588652",
+  "vc": 32,
+  "vn": "2.4",
+  "f": "kod-32.ozk",
+  "boy": 11346677,
+  "sha": "db74939641237b05cc4d0ade993601056652153b6c8fe8993576f0cab8596bb1",
   "not": [
-   "\"Yarın 15'te annemi aramayı hatırlat\" yaz, saatinde bildirim gelir",
-   "\"Her sabah 8'de haberleri özetle\" gibi zamanlı işler kurulur, KOD sen sormadan hazırlar",
-   "Ayarlar tek sayfada, konusuna göre toplu"
+   "Derin araştırma: konuyu alt sorulara böler, sayfaları okur, kaynaklı rapor yazar; sen çıksan da sürer, bitince haber verir",
+   "Cevap yazılırken ekranda görünür, Durdur düğmesiyle kesilir",
+   "Fotoğraftan nesne silme: istemediğin şeyi parmağınla boya, KOD silip yerini doldursun",
+   "Verdiğin bağlantıyı açıp okur, sorunu ona göre cevaplar",
+   "İnternette arama genişledi; masal, şiir gibi isteklerde her seferinde yenisini yazar"
   ]
  }
 }

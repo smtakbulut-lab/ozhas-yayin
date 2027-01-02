@@ -1,6 +1,6 @@
 {
- "n": 26701,
- "v": "14.63.0",
+ "n": 26901,
+ "v": "14.64.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -10,18 +10,28 @@
    "sha": "cffbdeead8ff4cc9aa32ecbecd3cc1bd0f34d3b9e97ba68ccf2676fa7c63899f"
   },
   "teyp": {
-   "vc": 267,
-   "vn": "14.63.0",
-   "f": "teyp-267.ozk",
+   "vc": 269,
+   "vn": "14.64.0",
+   "f": "teyp-269.ozk",
    "boy": 19054355,
-   "sha": "1799ecb717456f417b2ff11fce7dbd9676e290533e0240ec6697aa3bee3754ef"
+   "sha": "dd43716a22c2ac7497dcd9545d6973c84676804e9d9bfeec85349ae70b0c4901",
+   "not": [
+    "Teyp: Ayarlar sadeleşti, az kullanılanlar Gelişmiş bölümüne toplandı",
+    "Telefon: Ev sayfası ve araba düğmeleri yalnız bağlıysa ya da ayardan açılınca görünür",
+    "Güncelleme penceresinde neyin değiştiği ve hangi cihazı ilgilendirdiği yazar"
+   ]
   },
   "telefon": {
-   "vc": 266,
-   "vn": "14.63.0",
-   "f": "telefon-266.ozk",
+   "vc": 268,
+   "vn": "14.64.0",
+   "f": "telefon-268.ozk",
    "boy": 1077114,
-   "sha": "b68813049d8c8949a2acf871997c7c3ba762ec83c451c4ea49e06f929cbbf23b"
+   "sha": "f20abef070e4099df83c6793a7ebc7cc184944c91dbc8a58d81ce6361efbfa12",
+   "not": [
+    "Teyp: Ayarlar sadeleşti, az kullanılanlar Gelişmiş bölümüne toplandı",
+    "Telefon: Ev sayfası ve araba düğmeleri yalnız bağlıysa ya da ayardan açılınca görünür",
+    "Güncelleme penceresinde neyin değiştiği ve hangi cihazı ilgilendirdiği yazar"
+   ]
   },
   "onvo": {
    "vc": 251,
@@ -40,9 +50,8 @@
  },
  "min": 19,
  "not": [
-  "Teyp haritasında telefon simgesi: telefonundaki Google Haritalar teybin ekranına gelir, teypten dokunulur",
-  "Müzik sayfasında Sana göre: dinlediklerine, saate ve yola göre şarkı önerir",
-  "Haritada şeritler, yol boyunca hız sınırı, kavşakta hemen yakınlaşma",
-  "Wi-Fi müzik izni saklanır: her binişte yeniden sorulmaz"
+  "Teyp: Ayarlar sadeleşti, az kullanılanlar Gelişmiş bölümüne toplandı",
+  "Telefon: Ev sayfası ve araba düğmeleri yalnız bağlıysa ya da ayardan açılınca görünür",
+  "Güncelleme penceresinde neyin değiştiği ve hangi cihazı ilgilendirdiği yazar"
  ]
 }

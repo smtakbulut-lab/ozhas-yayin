@@ -1,16 +1,12 @@
 {
  "launcher": {
-  "vc": 219,
-  "vn": "3.0",
-  "f": "launcher-219.ozk",
-  "boy": 8484205,
-  "sha": "f3a1458b329df4ddc82cd8cf009e3fd95e416f82358212a5e664873ef02b7cf0",
+  "vc": 221,
+  "vn": "3.0.1",
+  "f": "launcher-221.ozk",
+  "boy": 8491082,
+  "sha": "89a249dc4154c2224b4f8db96d04f84b9561fb0ab65ac37499937b445be42232",
   "not": [
-   "Soldaki sayfa Gündem oldu: kilit ekranında gördüğün haber, altın ve döviz grafikleri, haberler tek yerde",
-   "Habere dokununca okuma penceresi açılır; sesli okur, paylaşır, KOD'a sorar",
-   "Depolama, dosyalar, reklam kalkanı ve internet hızı Kontrol'de (ana sayfadaki dişli)",
-   "Araçta bildiğin arıza kaydı için Biliyorum de, bir daha uyarmaz",
-   "KOD'un ana ekran aracı tek dokunuşla eklenir"
+   "Kilit ekranında saat artık haberlerin üstüne binmez, alt taraf siyah kalmaz"
   ]
  },
  "kod": {

@@ -10,14 +10,14 @@
   ]
  },
  "kod": {
-  "vc": 41,
-  "vn": "2.9.3",
-  "f": "kod-41.ozk",
-  "boy": 11820844,
-  "sha": "7c35516ee062aa651f34380e2e16620bb3428e1ae695fbcbca7debe29597e740",
+  "vc": 42,
+  "vn": "2.10.0",
+  "f": "kod-42.ozk",
+  "boy": 11865501,
+  "sha": "a1e058240582c583b99fdfc3dd815390cc83cef4d074bc6da29915924506fe69",
   "not": [
-   "İş verisi uyarısı kalktı: Code'a gönder deyince doğrudan gider",
-   "Yalnız şifre, kart numarası ve reçete satırı kendiliğinden gizlenir"
+   "Video Üret: bir cümle yaz, sahnesini, resmini, sesini ve müziğini kendisi yapıp kısa film çıkarır",
+   "Resim Yap: fotoğrafı gönder, ne istediğini yaz, sonucu sohbetin içinde görürsün"
   ]
  }
 }

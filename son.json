@@ -1,6 +1,6 @@
 {
- "n": 26501,
- "v": "14.62.0",
+ "n": 26701,
+ "v": "14.63.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -10,18 +10,18 @@
    "sha": "cffbdeead8ff4cc9aa32ecbecd3cc1bd0f34d3b9e97ba68ccf2676fa7c63899f"
   },
   "teyp": {
-   "vc": 265,
-   "vn": "14.62.0",
-   "f": "teyp-265.ozk",
-   "boy": 19033814,
-   "sha": "0fde5ee0d073080fa88c2b061c29454c7a3ca4ac405e22f53ce28ae1f98e1529"
+   "vc": 267,
+   "vn": "14.63.0",
+   "f": "teyp-267.ozk",
+   "boy": 19054355,
+   "sha": "1799ecb717456f417b2ff11fce7dbd9676e290533e0240ec6697aa3bee3754ef"
   },
   "telefon": {
-   "vc": 264,
-   "vn": "14.62.0",
-   "f": "telefon-264.ozk",
-   "boy": 1056573,
-   "sha": "d0eb6b1cab4e7079a23ab8bdaea5921c176d315c24f56033b54d3b44d4303b96"
+   "vc": 266,
+   "vn": "14.63.0",
+   "f": "telefon-266.ozk",
+   "boy": 1077114,
+   "sha": "b68813049d8c8949a2acf871997c7c3ba762ec83c451c4ea49e06f929cbbf23b"
   },
   "onvo": {
    "vc": 251,
@@ -40,8 +40,9 @@
  },
  "min": 19,
  "not": [
-  "Teyp: telefonun müziği Wi-Fi'dan, Bluetooth yedekte; hangisi sağlamsa o çalar",
-  "Teyp: Wi-Fi'dan gelen müzikte şarkı adı ve kapağı, daha çabuk şarkı değiştirme",
-  "Teyp: geri viteste müzik kesilmez, sürücü koltuğu ayarı düzeltildi"
+  "Teyp haritasında telefon simgesi: telefonundaki Google Haritalar teybin ekranına gelir, teypten dokunulur",
+  "Müzik sayfasında Sana göre: dinlediklerine, saate ve yola göre şarkı önerir",
+  "Haritada şeritler, yol boyunca hız sınırı, kavşakta hemen yakınlaşma",
+  "Wi-Fi müzik izni saklanır: her binişte yeniden sorulmaz"
  ]
 }

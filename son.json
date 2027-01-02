@@ -1,13 +1,16 @@
 {
  "launcher": {
-  "vc": 217,
-  "vn": "2.9",
-  "f": "launcher-217.ozk",
-  "boy": 8462606,
-  "sha": "c508bb2ed23b2f9cf79c4ecef75b7f8b6bbdb389f9c244664fba01f3fa1e6d02",
+  "vc": 219,
+  "vn": "3.0",
+  "f": "launcher-219.ozk",
+  "boy": 8484205,
+  "sha": "f3a1458b329df4ddc82cd8cf009e3fd95e416f82358212a5e664873ef02b7cf0",
   "not": [
-   "Kontrol sayfası: araç, ev, hızlı ayarlar ve izinler tek yerde",
-   "Ana sayfada saatin yanındaki çarka dokun"
+   "Soldaki sayfa Gündem oldu: kilit ekranında gördüğün haber, altın ve döviz grafikleri, haberler tek yerde",
+   "Habere dokununca okuma penceresi açılır; sesli okur, paylaşır, KOD'a sorar",
+   "Depolama, dosyalar, reklam kalkanı ve internet hızı Kontrol'de (ana sayfadaki dişli)",
+   "Araçta bildiğin arıza kaydı için Biliyorum de, bir daha uyarmaz",
+   "KOD'un ana ekran aracı tek dokunuşla eklenir"
   ]
  },
  "kod": {

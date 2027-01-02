@@ -14,16 +14,17 @@
   ]
  },
  "kod": {
-  "vc": 34,
-  "vn": "2.6",
-  "f": "kod-34.ozk",
-  "boy": 11609744,
-  "sha": "bcff3d26c2bd00c86bd7dd843d2fb03a13ab656194e24f32b98943dc754fa66a",
+  "vc": 35,
+  "vn": "2.7",
+  "f": "kod-35.ozk",
+  "boy": 11744157,
+  "sha": "0b107a7f4011b5da81dfe7779f291556fad0b43f5a647e540144a76652043ec0",
   "not": [
-   "Yazdığı oyunu ya da uygulamayı APK ve ZIP dosyası olarak verir; sonra istediğin değişikliği üstüne günceller",
-   "Uygulamaların için müzikli, animasyonlu tanıtım filmi yapar ve galeriye kaydeder",
-   "\"Bu konuyu Code'a sor\" yazınca doğrudan Code'un kutusuna gider",
-   "Sohbette en alta inen ok; hata kaydı Code'a kendiliğinden ulaşır"
+   "Yeni adı ÖzhasKod; yazı kutusu yenilendi: resim kutunun içinde, artı menüsü, Düşün ve Ara düğmeleri",
+   "Üstteki halka: bağlı yapay zekâların bugünkü ücretsiz hakkından ne kadar kullanıldığını gösterir",
+   "DeepSeek, Mistral, GPT, Qwen gibi açık modeller NVIDIA, Groq ve OpenRouter üzerinden ücretsiz uzman olur",
+   "Hafıza büyüyünce ekranın iki saniye donması giderildi",
+   "Yanlış anahtar yapıştırılırsa nedenini söyler"
   ]
  }
 }

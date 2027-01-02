@@ -1,6 +1,6 @@
 {
- "n": 26101,
- "v": "14.59.0",
+ "n": 26201,
+ "v": "14.60.0",
  "apk": {
   "genel": {
    "vc": 249,
@@ -10,11 +10,11 @@
    "sha": "cffbdeead8ff4cc9aa32ecbecd3cc1bd0f34d3b9e97ba68ccf2676fa7c63899f"
   },
   "teyp": {
-   "vc": 256,
-   "vn": "14.52.0",
-   "f": "teyp-256.ozk",
-   "boy": 18980442,
-   "sha": "d013f854d9aac775b5ae3e227f5ec22da55f694fb920deb3367b1a056e3a7a74"
+   "vc": 262,
+   "vn": "14.60.0",
+   "f": "teyp-262.ozk",
+   "boy": 19029718,
+   "sha": "8fe9a1831901b38f7cdd8fe23c943a2ae311ad13db15ba0b41c6d67fa1b9312f"
   },
   "telefon": {
    "vc": 261,
@@ -40,9 +40,9 @@
  },
  "min": 19,
  "not": [
-  "Teyp iki yüzlü: Android Auto yalnız bağlıyken görünür, açma kapama teypte",
-  "Telefondaki müzik teybe Wi-Fi'dan gelebilir, Bluetooth aramalara kalır",
-  "Teypten ileri ya da çal denince kapalı müzik uygulaması uyanır",
-  "Arabada telefonun sesi kendiliğinden sona alınır"
+  "Özhas Ses: Müziğe göre ayarla. Türü kendisi tanır, bas, tiz ve sözü ayarlar",
+  "Konser, 8D, Derin bas, Net söz, Gece; sürücü koltuğu ve hıza göre ses",
+  "Yoldan sapınca yeni yol birkaç saniyede çizilir",
+  "Eve ya da işe giderken yolu kendisi çizer"
  ]
 }

@@ -1,6 +1,6 @@
 {
- "n": 26902,
- "v": "14.64.1",
+ "n": 26903,
+ "v": "14.64.2",
  "apk": {
   "genel": {
    "vc": 249,
@@ -50,7 +50,7 @@
  },
  "min": 19,
  "not": [
-  "TV: Açılmayan film ve dizide daha uzun bekler, 1, 2 ve 3 dakika sonra kendisi yeniden dener",
-  "TV: Hesap boşken 'bütün ekranları kapat' demez"
+  "TV: açılmayan yayında sorunun televizyonda mı sunucuda mı olduğunu kendisi bulup yazar",
+  "TV: Samsung yavaş açılan yayını erken bırakmaz"
  ]
 }
